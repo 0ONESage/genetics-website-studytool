@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Evolution &amp; Genetics &mdash; Genetics Lab</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="main-content">
+    <div class="container">
+
+      <!-- Page Header -->
+      <div class="page-header" style="border-color: var(--color-evolution-light)">
+        <h1><span class="page-header-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span> Evolution &amp; Genetics</h1>
+        <p>Explore the genetic mechanisms that drive evolution: gene flow, genetic drift, and natural selection.</p>
+      </div>
+
+      <!-- Tabs -->
+      <div class="tabs evo-tabs" id="mainTabs">
+        <button class="tab-btn active" data-tab="tab-learn">Learn</button>
+        <button class="tab-btn" data-tab="tab-mechanisms">Mechanisms</button>
+        <button class="tab-btn" data-tab="tab-quiz">Quiz</button>
+      </div>
+
+      <!-- ============== LEARN TAB ============== -->
+      <div class="tab-panel active" id="tab-learn">
+
+        <!-- Introduction -->
+        <div class="card animate-in">
+          <h2 class="card-title">How Genetics Drives Evolution</h2>
+          <p class="card-subtitle">Evolution is the change in allele frequencies in a population over time. Three key mechanisms cause these changes: gene flow, genetic drift, and natural selection.</p>
+
+          <div class="concept-box evo-accent">
+            <h3>Key Idea</h3>
+            <p>Variation in populations comes from <strong>recombination</strong>, <strong>crossing over</strong>, and <strong>mutations</strong> in sexual reproduction. In asexual reproduction, <strong>mutations</strong> are the only source of variation. Without variation, natural selection cannot act &mdash; everyone survives or everyone dies.</p>
+          </div>
+        </div>
+
+        <!-- Gene Flow -->
+        <div class="card animate-in">
+          <h2 class="card-title">1. Gene Flow</h2>
+          <div class="evo-mechanism-header" style="background: #d1fae5; border-left: 4px solid #10b981">
+            <p class="evo-mechanism-def"><strong>Gene flow</strong> is the movement of alleles between populations caused by <strong>emigration</strong> (leaving) and <strong>immigration</strong> (arriving).</p>
+          </div>
+
+          <div class="evo-details">
+            <ul>
+              <li>Caused by individuals moving from one population to another</li>
+              <li>Causes populations to become more <strong>similar</strong> (alike)</li>
+              <li>More individuals share the same alleles</li>
+              <li>Think of it like <strong>paints mixing</strong> &mdash; the more you mix, the more similar the colors become</li>
+            </ul>
+          </div>
+
+          <div class="evo-example-box">
+            <strong>Example:</strong> A group of brown beetles migrates to an island population of mostly green beetles. Over generations, the brown allele spreads through the island population, making both populations more similar.
+          </div>
+        </div>
+
+        <!-- Genetic Drift -->
+        <div class="card animate-in">
+          <h2 class="card-title">2. Genetic Drift</h2>
+          <div class="evo-mechanism-header" style="background: #dbeafe; border-left: 4px solid #3b82f6">
+            <p class="evo-mechanism-def"><strong>Genetic drift</strong> is a <strong>random</strong> change in allele frequencies in a population. It has the biggest effects in <strong>small populations</strong>.</p>
+          </div>
+
+          <div class="evo-details">
+            <ul>
+              <li>Caused by <strong>random chance</strong>, not by which alleles are &ldquo;best suited&rdquo;</li>
+              <li>Has the biggest effect in <strong>small populations</strong></li>
+              <li>Causes populations to become more <strong>different</strong> from each other</li>
+              <li>Causes the <strong>elimination or reduction</strong> of alleles from a population</li>
+              <li>Can lead to creation of <strong>new species</strong> (speciation)</li>
+              <li>Nothing to do with &ldquo;best suited&rdquo; &mdash; it&rsquo;s purely random</li>
+            </ul>
+          </div>
+
+          <div class="evo-example-box">
+            <strong>Example:</strong> A storm kills most of a small beetle population by chance. The surviving beetles happen to all be green, so the brown allele is lost &mdash; not because brown was less fit, but by random chance.
+          </div>
+        </div>
+
+        <!-- Natural Selection -->
+        <div class="card animate-in">
+          <h2 class="card-title">3. Natural Selection</h2>
+          <div class="evo-mechanism-header" style="background: #fef3c7; border-left: 4px solid #f59e0b">
+            <p class="evo-mechanism-def"><strong>Natural selection</strong> is the process where alleles that are <strong>best suited to the environment</strong> are more likely to be passed on to the next generation.</p>
+          </div>
+
+          <div class="evo-details">
+            <ul>
+              <li>Variation comes from <strong>recombination, crossing over, and mutations</strong> (sexual reproduction)</li>
+              <li>In asexual reproduction, <strong>mutations</strong> are the only source of variation</li>
+              <li>Alleles best suited to the environment will be <strong>passed on</strong></li>
+              <li><strong>Harmful alleles</strong> will often decrease in frequency or disappear</li>
+              <li><strong>Recessive genes</strong> can &ldquo;hide&rdquo; for many generations (remember: carriers don&rsquo;t show the trait)</li>
+              <li>Sometimes <strong>heterozygous is an advantage</strong> &mdash; sickle cell trait provides some protection against malaria (<strong>heterozygous advantage</strong>)</li>
+            </ul>
+          </div>
+
+          <div class="evo-example-box">
+            <strong>Example &mdash; Rock Pocket Mice:</strong> On dark lava rock, dark-colored mice survive better (camouflage from predators). On light sand, light-colored mice survive better. The environment selects for the allele that provides the best camouflage.
+          </div>
+
+          <div class="evo-example-box" style="margin-top: var(--space-md)">
+            <strong>Example &mdash; Sickle Cell &amp; Malaria:</strong> People with one sickle cell allele (heterozygous, HbAS) have some protection against malaria without the full effects of sickle cell disease. This <strong>heterozygous advantage</strong> keeps the sickle cell allele common in regions where malaria is prevalent.
+          </div>
+        </div>
+
+        <!-- Comparison -->
+        <div class="card animate-in">
+          <h2 class="card-title">Gene Flow vs Genetic Drift vs Natural Selection</h2>
+
+          <div class="evo-compare-table-wrap">
+            <table class="mitosis-comparison-table">
+              <thead>
+                <tr>
+                  <th>Feature</th>
+                  <th style="background:#d1fae5;color:#047857">Gene Flow</th>
+                  <th style="background:#dbeafe;color:#1d4ed8">Genetic Drift</th>
+                  <th style="background:#fef3c7;color:#92400e">Natural Selection</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Cause</strong></td>
+                  <td>Migration (movement between populations)</td>
+                  <td>Random chance events</td>
+                  <td>Environmental pressures</td>
+                </tr>
+                <tr>
+                  <td><strong>Effect on populations</strong></td>
+                  <td>Makes populations more <strong>similar</strong></td>
+                  <td>Makes populations more <strong>different</strong></td>
+                  <td>Adapts populations to their <strong>environment</strong></td>
+                </tr>
+                <tr>
+                  <td><strong>Based on fitness?</strong></td>
+                  <td>No</td>
+                  <td>No (random)</td>
+                  <td>Yes (&ldquo;survival of the fittest&rdquo;)</td>
+                </tr>
+                <tr>
+                  <td><strong>Biggest effect in&hellip;</strong></td>
+                  <td>Connected populations</td>
+                  <td>Small populations</td>
+                  <td>All populations</td>
+                </tr>
+                <tr>
+                  <td><strong>Effect on alleles</strong></td>
+                  <td>Shares alleles between populations</td>
+                  <td>Eliminates alleles randomly</td>
+                  <td>Increases beneficial, decreases harmful alleles</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Epigenetics & Evolution -->
+        <div class="card animate-in">
+          <h2 class="card-title">Epigenetics &amp; Evolution</h2>
+          <div class="concept-box evo-accent">
+            <p>The <strong>genome</strong> changes slowly through random mutation and natural selection &mdash; it takes many generations for a genetic trait to become common. The <strong>epigenome</strong>, on the other hand, can change <strong>rapidly</strong> in response to environmental signals.</p>
+            <ul style="margin-top: var(--space-md)">
+              <li>Epigenetic changes can happen in <strong>many individuals at once</strong></li>
+              <li>Some experiences of parents may <strong>pass to future generations</strong> through epigenetic inheritance</li>
+              <li>The epigenome allows organisms to adjust gene expression to fit their environment <strong>without changing DNA code</strong></li>
+              <li>Think of it as: making changes for survival while the DNA &ldquo;catches up&rdquo;</li>
+            </ul>
+          </div>
+
+          <div class="evo-example-box">
+            <strong>Example &mdash; Dutch Famine (1944):</strong> Offspring of mothers who experienced famine during pregnancy had higher rates of coronary heart disease and obesity &mdash; even though their DNA wasn&rsquo;t changed. This is an example of <strong>epigenetic inheritance</strong>.
+          </div>
+        </div>
+
+        <!-- Bacterial Resistance -->
+        <div class="card animate-in">
+          <h2 class="card-title">Antibiotic Resistance &mdash; Natural Selection in Action</h2>
+          <p class="card-subtitle">Antibiotic resistance is a real-world example of natural selection happening right now.</p>
+
+          <div class="evo-resistance-steps">
+            <div class="evo-resist-step">
+              <div class="evo-resist-num">1</div>
+              <div>
+                <strong>Lots of germs</strong>
+                <p>A few are drug-resistant (by random mutation).</p>
+              </div>
+            </div>
+            <div class="evo-resist-step">
+              <div class="evo-resist-num">2</div>
+              <div>
+                <strong>Antibiotics kill bacteria</strong>
+                <p>The drug kills bacteria causing illness, as well as good bacteria protecting the body.</p>
+              </div>
+            </div>
+            <div class="evo-resist-step">
+              <div class="evo-resist-num">3</div>
+              <div>
+                <strong>Resistant bacteria survive</strong>
+                <p>Drug-resistant bacteria are now allowed to grow and take over.</p>
+              </div>
+            </div>
+            <div class="evo-resist-step">
+              <div class="evo-resist-num">4</div>
+              <div>
+                <strong>Resistance spreads</strong>
+                <p>Some bacteria give their drug-resistance to other bacteria, causing more problems.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="mc-learn" class="mt-lg"></div>
+      </div>
+
+      <!-- ============== MECHANISMS TAB ============== -->
+      <div class="tab-panel" id="tab-mechanisms">
+
+        <!-- Allele Frequency Simulation -->
+        <div class="card">
+          <h2 class="card-title">Allele Frequency Simulation</h2>
+          <p class="card-subtitle">Watch how allele frequencies change over generations due to different evolutionary mechanisms. Adjust the parameters and run the simulation.</p>
+
+          <div class="evo-sim-controls" id="simControls">
+            <div class="evo-sim-row">
+              <div class="evo-sim-group">
+                <label class="form-label">Mechanism</label>
+                <select class="form-select" id="simMechanism">
+                  <option value="drift">Genetic Drift</option>
+                  <option value="selection">Natural Selection</option>
+                  <option value="flow">Gene Flow</option>
+                </select>
+              </div>
+              <div class="evo-sim-group">
+                <label class="form-label">Population Size</label>
+                <select class="form-select" id="simPopSize">
+                  <option value="20">Small (20)</option>
+                  <option value="100" selected>Medium (100)</option>
+                  <option value="500">Large (500)</option>
+                </select>
+              </div>
+              <div class="evo-sim-group">
+                <label class="form-label">Starting Allele A Frequency</label>
+                <input type="range" id="simStartFreq" min="5" max="95" value="50" class="evo-slider">
+                <span id="simStartFreqLabel" class="evo-slider-label">50%</span>
+              </div>
+            </div>
+            <div class="evo-sim-row" id="simExtraControls"></div>
+            <div style="display:flex;gap:var(--space-sm);flex-wrap:wrap;margin-top:var(--space-md)">
+              <button class="btn btn-primary btn-sm" id="simRunBtn" style="background:var(--color-evolution)">Run Simulation</button>
+              <button class="btn btn-secondary btn-sm" id="simResetBtn">Reset</button>
+            </div>
+          </div>
+
+          <div id="simResults" style="margin-top:var(--space-lg)"></div>
+        </div>
+
+        <!-- Mechanism Identifier -->
+        <div class="card animate-in">
+          <h2 class="card-title">Mechanism Identifier Challenge</h2>
+          <p class="card-subtitle">Read each scenario and identify which evolutionary mechanism is at work.</p>
+          <div id="mechChallenge"></div>
+        </div>
+
+        <div id="mc-mechanisms" class="mt-lg"></div>
+      </div>
+
+      <!-- ============== QUIZ TAB ============== -->
+      <div class="tab-panel" id="tab-quiz">
+        <div id="quizContainer"></div>
+      </div>
+
+    </div>
+
+    <footer class="footer">
+      <p>Genetics Lab &mdash; Evolution &amp; Genetics</p>
+    </footer>
+  </div>
+
+  <script src="utils.js"></script>
+  <script src="evolution.js"></script>
+  <script>
+    (function() {
+      GeneticsApp.nav.render('evolution');
+      GeneticsApp.tabs.init('#mainTabs');
+      GeneticsApp.animate.init();
+
+      GeneticsApp.renderMarkComplete('mc-learn', 'evolution', 'learn', 'Evolution Concepts');
+      GeneticsApp.renderMarkComplete('mc-mechanisms', 'evolution', 'mechanisms', 'Mechanisms');
+
+      if (window.EvolutionPage) {
+        EvolutionPage.init();
+      }
+    })();
+  </script>
+</body>
+</html>

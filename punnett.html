@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Punnett Squares & Inheritance — Genetics Lab</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="main-content">
+    <div class="container">
+
+      <!-- Page Header -->
+      <div class="page-header">
+        <h1><span class="page-header-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg></span> Punnett Squares & Inheritance Patterns</h1>
+        <p>Learn to predict offspring genotypes and phenotypes using Punnett squares, and explore how different inheritance patterns work.</p>
+      </div>
+
+      <!-- Tabs -->
+      <div class="tabs" id="mainTabs">
+        <button class="tab-btn active" data-tab="tab-learn">Learn</button>
+        <button class="tab-btn" data-tab="tab-practice">Practice</button>
+        <button class="tab-btn" data-tab="tab-patterns">Inheritance Patterns</button>
+        <button class="tab-btn" data-tab="tab-quiz">Quiz</button>
+      </div>
+
+      <!-- ============== LEARN TAB ============== -->
+      <div class="tab-panel active" id="tab-learn">
+
+        <!-- Mendel's Laws -->
+        <div class="card animate-in">
+          <h2 class="card-title">Gregor Mendel &mdash; Father of Genetics</h2>
+          <p class="card-subtitle">Austrian monk who studied pea plants in the 1860s. He chose peas because they were easy to grow, produced many offspring, had distinct traits, could self-pollinate, and could be easily cross-pollinated.</p>
+
+          <div class="concept-box">
+            <h3>1. Law of Traits (Law of Unit Factors)</h3>
+            <p>Each organism contains <span class="key-term">two copies</span> of a factor (gene) that controls a trait. Different versions of the same trait are called <span class="key-term">alleles</span>.</p>
+            <ul>
+              <li>Genes are sections of a chromosome that control one trait</li>
+              <li>Some factors have more than 2 alleles (e.g., blood type: A, B, O)</li>
+            </ul>
+          </div>
+
+          <div class="concept-box">
+            <h3>2. Law of Dominance</h3>
+            <p>One trait can <span class="key-term">mask or hide</span> another trait.</p>
+            <ul>
+              <li>The <span class="key-term">dominant</span> trait can hide the other (capital letter, e.g., B)</li>
+              <li>The <span class="key-term">recessive</span> trait is hidden (lowercase letter, e.g., b)</li>
+              <li>BB = homozygous dominant, Bb = heterozygous, bb = homozygous recessive</li>
+              <li>The dominant trait is NOT always the most common or most &ldquo;useful&rdquo;</li>
+            </ul>
+          </div>
+
+          <div class="concept-box">
+            <h3>3. Law of Segregation</h3>
+            <p>When gametes (sperm and egg) form, the two copies of each gene <span class="key-term">separate randomly</span> so one copy ends up in each gamete.</p>
+            <ul>
+              <li>Offspring get one copy from each parent</li>
+              <li>This is why siblings don&rsquo;t look alike</li>
+              <li>Sometimes this doesn&rsquo;t happen correctly &mdash; called <span class="key-term">nondisjunction</span> (e.g., Down Syndrome)</li>
+            </ul>
+          </div>
+
+          <div class="concept-box">
+            <h3>4. Law of Independent Assortment</h3>
+            <p>When two or more genes are inherited, different traits have the opportunity of <span class="key-term">occurring together independently</span>.</p>
+            <ul>
+              <li>Brown hair doesn&rsquo;t always mean brown eyes</li>
+              <li>Exception: genes on the same chromosome tend to stick together (linked genes), separated only by crossing over</li>
+            </ul>
+          </div>
+
+          <div id="mc-laws"></div>
+        </div>
+
+        <!-- Vocabulary -->
+        <div class="card animate-in">
+          <h2 class="card-title">Key Vocabulary</h2>
+          <div class="vocab-grid">
+            <div class="vocab-item">
+              <dl><dt>Allele</dt><dd>A different form of the same gene (e.g., brown and blond are alleles for hair color)</dd></dl>
+            </div>
+            <div class="vocab-item">
+              <dl><dt>Genotype</dt><dd>The genetic makeup of an organism (e.g., BB, Bb, or bb)</dd></dl>
+            </div>
+            <div class="vocab-item">
+              <dl><dt>Phenotype</dt><dd>The physical appearance or observable trait (e.g., brown hair)</dd></dl>
+            </div>
+            <div class="vocab-item">
+              <dl><dt>Homozygous (Purebred)</dt><dd>Two alleles for a gene are the same (BB or bb). &ldquo;Homo&rdquo; = same</dd></dl>
+            </div>
+            <div class="vocab-item">
+              <dl><dt>Heterozygous (Hybrid)</dt><dd>Two alleles for a gene are different (Bb). &ldquo;Hetero&rdquo; = different</dd></dl>
+            </div>
+            <div class="vocab-item">
+              <dl><dt>Dominant</dt><dd>The allele that shows when at least one copy is present (capital letter)</dd></dl>
+            </div>
+            <div class="vocab-item">
+              <dl><dt>Recessive</dt><dd>The allele that only shows when two copies are present (lowercase letter)</dd></dl>
+            </div>
+            <div class="vocab-item">
+              <dl><dt>Monohybrid Cross</dt><dd>A cross looking at only one trait (2&times;2 Punnett square)</dd></dl>
+            </div>
+            <div class="vocab-item">
+              <dl><dt>Dihybrid Cross</dt><dd>A cross looking at two traits (4&times;4 Punnett square)</dd></dl>
+            </div>
+            <div class="vocab-item">
+              <dl><dt>P Generation</dt><dd>The parent generation</dd></dl>
+            </div>
+            <div class="vocab-item">
+              <dl><dt>F1 Generation</dt><dd>First filial generation &mdash; children of the parents</dd></dl>
+            </div>
+            <div class="vocab-item">
+              <dl><dt>F2 Generation</dt><dd>Second filial generation &mdash; grandchildren</dd></dl>
+            </div>
+            <div class="vocab-item">
+              <dl><dt>Phenotype Ratio</dt><dd>A comparison of the different phenotypes (e.g., 3:1)</dd></dl>
+            </div>
+            <div class="vocab-item">
+              <dl><dt>Genotype Ratio</dt><dd>A comparison of the different genotypes (e.g., 1:2:1)</dd></dl>
+            </div>
+            <div class="vocab-item">
+              <dl><dt>Test Cross</dt><dd>Crossing an unknown genotype with a homozygous recessive to determine the unknown genotype</dd></dl>
+            </div>
+            <div class="vocab-item">
+              <dl><dt>Carrier</dt><dd>An individual with one copy of a recessive allele who doesn&rsquo;t show the trait but can pass it on</dd></dl>
+            </div>
+          </div>
+          <div id="mc-vocab" class="mt-lg"></div>
+        </div>
+
+        <!-- Step-by-Step Walkthrough -->
+        <div class="card animate-in">
+          <h2 class="card-title">How to Complete a Punnett Square</h2>
+
+          <div class="concept-box">
+            <h3>Step 1: Identify the Parent Genotypes</h3>
+            <p>Read the problem to determine each parent&rsquo;s genotype. For example: &ldquo;A man heterozygous for dimples (Dd) marries a woman also heterozygous for dimples (Dd).&rdquo;</p>
+          </div>
+
+          <div class="concept-box">
+            <h3>Step 2: Determine the Gametes</h3>
+            <p>Each parent can pass on one of their two alleles. Dd produces gametes: D and d.</p>
+          </div>
+
+          <div class="concept-box">
+            <h3>Step 3: Set Up the Grid</h3>
+            <p>Place one parent&rsquo;s gametes across the top and the other&rsquo;s down the side.</p>
+          </div>
+
+          <div class="concept-box">
+            <h3>Step 4: Fill In the Squares</h3>
+            <p>Combine the allele from the top with the allele from the side for each cell. Write the dominant allele first (capital before lowercase).</p>
+          </div>
+
+          <div class="concept-box">
+            <h3>Step 5: Count Results</h3>
+            <p>Identify genotypes and phenotypes. For Dd &times; Dd:</p>
+            <ul>
+              <li><strong>Genotype ratio:</strong> 1 DD : 2 Dd : 1 dd (1:2:1)</li>
+              <li><strong>Phenotype ratio:</strong> 3 with dimples : 1 without dimples (3:1)</li>
+            </ul>
+          </div>
+
+          <!-- Interactive example -->
+          <div class="example-cross" style="margin-top:var(--space-lg)">
+            <h3 class="example-cross-title">Example: Dd &times; Dd (Dimples)</h3>
+            <div class="punnett-grid-container">
+              <div class="punnett-grid mono" style="pointer-events:none">
+                <div class="punnett-cell corner">&times;</div>
+                <div class="punnett-cell parent-top">D</div>
+                <div class="punnett-cell parent-top">d</div>
+                <div class="punnett-cell parent-left">D</div>
+                <div class="punnett-cell offspring filled correct">DD</div>
+                <div class="punnett-cell offspring filled correct">Dd</div>
+                <div class="punnett-cell parent-left">d</div>
+                <div class="punnett-cell offspring filled correct">Dd</div>
+                <div class="punnett-cell offspring filled correct">dd</div>
+              </div>
+            </div>
+            <p class="text-muted text-center mt-md">Genotype ratio: 1 DD : 2 Dd : 1 dd &nbsp;|&nbsp; Phenotype ratio: 3 dimples : 1 no dimples</p>
+          </div>
+
+          <div id="mc-walkthrough" class="mt-lg"></div>
+        </div>
+      </div>
+
+      <!-- ============== PRACTICE TAB ============== -->
+      <div class="tab-panel" id="tab-practice">
+        <div class="card">
+          <h2 class="card-title">Punnett Square Builder</h2>
+          <p class="card-subtitle">Choose parent genotypes and fill in the Punnett square. Click each empty cell to enter the correct offspring genotype.</p>
+
+          <!-- Preset Problems -->
+          <h3 style="margin-bottom:var(--space-md)">Try a Problem</h3>
+          <div class="preset-grid" id="presetGrid"></div>
+
+          <hr style="border:none;border-top:1px solid var(--color-border);margin:var(--space-xl) 0">
+
+          <!-- Custom Cross -->
+          <h3 style="margin-bottom:var(--space-md)">Or Build Your Own</h3>
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label">Cross Type</label>
+              <select class="form-select" id="crossType">
+                <option value="mono">Monohybrid (2&times;2)</option>
+                <option value="di">Dihybrid (4&times;4)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Parent 1</label>
+              <input class="form-input" type="text" id="parent1Input" placeholder="e.g., Bb" maxlength="8">
+            </div>
+            <div class="form-group">
+              <label class="form-label">Parent 2</label>
+              <input class="form-input" type="text" id="parent2Input" placeholder="e.g., Bb" maxlength="8">
+            </div>
+            <div class="form-group" style="align-self:end">
+              <button class="btn btn-primary" id="generateBtn">Generate</button>
+            </div>
+          </div>
+
+          <!-- Punnett Grid Area -->
+          <div id="punnettArea"></div>
+
+          <!-- Results -->
+          <div id="resultsArea"></div>
+        </div>
+
+        <div id="mc-practice" class="mt-lg"></div>
+      </div>
+
+      <!-- ============== INHERITANCE PATTERNS TAB ============== -->
+      <div class="tab-panel" id="tab-patterns">
+        <div class="card">
+          <h2 class="card-title">Inheritance Patterns</h2>
+          <p class="card-subtitle">Explore all 12 inheritance patterns. Each includes an explanation, worked example, and interactive practice.</p>
+
+          <!-- Pattern Navigation -->
+          <div class="pattern-nav" id="patternNav"></div>
+
+          <!-- Pattern Detail Panels -->
+          <div id="patternDetails"></div>
+        </div>
+
+        <div id="mc-patterns" class="mt-lg"></div>
+      </div>
+
+      <!-- ============== QUIZ TAB ============== -->
+      <div class="tab-panel" id="tab-quiz">
+        <div id="quizContainer"></div>
+      </div>
+
+    </div>
+
+    <footer class="footer">
+      <p>Genetics Lab &mdash; Punnett Squares & Inheritance Patterns</p>
+    </footer>
+  </div>
+
+  <script src="utils.js"></script>
+  <script src="punnett.js"></script>
+  <script>
+    (function() {
+      // Render nav and tabs
+      GeneticsApp.nav.render('punnett');
+      GeneticsApp.tabs.init('#mainTabs');
+      GeneticsApp.animate.init();
+
+      // Mark complete buttons
+      GeneticsApp.renderMarkComplete('mc-laws', 'punnett', 'learn-laws', 'Mendel\'s Laws');
+      GeneticsApp.renderMarkComplete('mc-vocab', 'punnett', 'learn-vocab', 'Vocabulary');
+      GeneticsApp.renderMarkComplete('mc-walkthrough', 'punnett', 'learn-walkthrough', 'Punnett Walkthrough');
+      GeneticsApp.renderMarkComplete('mc-practice', 'punnett', 'practice', 'Practice');
+      GeneticsApp.renderMarkComplete('mc-patterns', 'punnett', 'patterns', 'Inheritance Patterns');
+
+      // Initialize Punnett page features
+      if (window.PunnettPage) {
+        PunnettPage.init();
+      }
+    })();
+  </script>
+</body>
+</html>

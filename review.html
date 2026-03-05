@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Review &amp; Quizzes &mdash; Genetics Lab</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="main-content">
+    <div class="container">
+
+      <!-- Page Header -->
+      <div class="page-header" style="border-color: var(--color-review-light)">
+        <h1><span class="page-header-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="2" width="8" height="4" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4"/><path d="M12 16h4"/><path d="M8 11h.01"/><path d="M8 16h.01"/></svg></span> Review &amp; Quizzes</h1>
+        <p>Flashcards for all vocabulary, a comprehensive quiz bank, and your progress dashboard.</p>
+      </div>
+
+      <!-- Tabs -->
+      <div class="tabs review-tabs" id="mainTabs">
+        <button class="tab-btn active" data-tab="tab-flashcards">Flashcards</button>
+        <button class="tab-btn" data-tab="tab-quiz">Comprehensive Quiz</button>
+        <button class="tab-btn" data-tab="tab-progress">Progress</button>
+      </div>
+
+      <!-- ============== FLASHCARDS TAB ============== -->
+      <div class="tab-panel active" id="tab-flashcards">
+        <div class="card">
+          <h2 class="card-title">Vocabulary Flashcards</h2>
+          <p class="card-subtitle">Click a card to flip it. Use the topic filters to focus on specific areas.</p>
+
+          <div class="rev-filter-bar" id="flashcardFilters">
+            <button class="rev-filter-btn active" data-topic="all">All Topics</button>
+            <button class="rev-filter-btn" data-topic="punnett" style="--fc:#3b82f6">Punnett Squares</button>
+            <button class="rev-filter-btn" data-topic="pedigree" style="--fc:#8b5cf6">Pedigrees</button>
+            <button class="rev-filter-btn" data-topic="karyotype" style="--fc:#ec4899">Karyotypes</button>
+            <button class="rev-filter-btn" data-topic="dna" style="--fc:#06b6d4">DNA &amp; Mutations</button>
+            <button class="rev-filter-btn" data-topic="mitosis" style="--fc:#6366f1">Mitosis/Meiosis</button>
+            <button class="rev-filter-btn" data-topic="evolution" style="--fc:#14b8a6">Evolution</button>
+            <button class="rev-filter-btn" data-topic="advances" style="--fc:#f97316">Advances</button>
+          </div>
+
+          <div class="rev-flashcard-controls">
+            <button class="btn btn-secondary btn-sm" id="fcShuffle">Shuffle</button>
+            <span id="fcCount" class="rev-fc-count"></span>
+          </div>
+
+          <div id="flashcardArea" class="rev-flashcard-grid"></div>
+        </div>
+
+        <div id="mc-flashcards" class="mt-lg"></div>
+      </div>
+
+      <!-- ============== QUIZ TAB ============== -->
+      <div class="tab-panel" id="tab-quiz">
+        <div class="card">
+          <h2 class="card-title">Comprehensive Quiz</h2>
+          <p class="card-subtitle">Test your knowledge across all topics. Filter by topic or take the full exam.</p>
+
+          <div class="rev-filter-bar" id="quizFilters">
+            <button class="rev-filter-btn active" data-topic="all">All Topics</button>
+            <button class="rev-filter-btn" data-topic="punnett" style="--fc:#3b82f6">Punnett Squares</button>
+            <button class="rev-filter-btn" data-topic="pedigree" style="--fc:#8b5cf6">Pedigrees</button>
+            <button class="rev-filter-btn" data-topic="karyotype" style="--fc:#ec4899">Karyotypes</button>
+            <button class="rev-filter-btn" data-topic="dna" style="--fc:#06b6d4">DNA &amp; Mutations</button>
+            <button class="rev-filter-btn" data-topic="mitosis" style="--fc:#6366f1">Mitosis/Meiosis</button>
+            <button class="rev-filter-btn" data-topic="evolution" style="--fc:#14b8a6">Evolution</button>
+            <button class="rev-filter-btn" data-topic="advances" style="--fc:#f97316">Advances</button>
+          </div>
+
+          <div id="quizContainer"></div>
+        </div>
+      </div>
+
+      <!-- ============== PROGRESS TAB ============== -->
+      <div class="tab-panel" id="tab-progress">
+        <div class="card">
+          <h2 class="card-title">Your Progress Dashboard</h2>
+          <p class="card-subtitle">Track your completion across all topics and review your quiz history.</p>
+
+          <!-- Overall Progress -->
+          <div class="rev-overall">
+            <div class="rev-overall-ring" id="overallRing">
+              <svg viewBox="0 0 120 120" width="120" height="120">
+                <circle cx="60" cy="60" r="52" fill="none" stroke="#e5e7eb" stroke-width="10"/>
+                <circle cx="60" cy="60" r="52" fill="none" stroke="url(#progressGrad)" stroke-width="10"
+                  stroke-dasharray="327" stroke-dashoffset="327" stroke-linecap="round"
+                  transform="rotate(-90 60 60)" id="progressCircle"/>
+                <defs>
+                  <linearGradient id="progressGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="#3b82f6"/>
+                    <stop offset="50%" stop-color="#8b5cf6"/>
+                    <stop offset="100%" stop-color="#06b6d4"/>
+                  </linearGradient>
+                </defs>
+              </svg>
+              <div class="rev-overall-pct" id="overallPct">0%</div>
+            </div>
+            <div class="rev-overall-label">Overall Completion</div>
+          </div>
+
+          <!-- Per-Topic Progress -->
+          <div id="topicProgress" class="rev-topic-grid"></div>
+        </div>
+
+        <!-- Quiz Score History -->
+        <div class="card animate-in">
+          <h2 class="card-title">Quiz Score History</h2>
+          <div id="scoreHistory"></div>
+        </div>
+
+        <!-- Reset -->
+        <div class="card animate-in" style="text-align:center">
+          <p style="color:var(--color-text-secondary);margin-bottom:var(--space-md)">Want to start fresh?</p>
+          <button class="btn btn-secondary btn-sm" id="resetProgress">Reset All Progress</button>
+        </div>
+      </div>
+
+    </div>
+
+    <footer class="footer">
+      <p>Genetics Lab &mdash; Review &amp; Quizzes</p>
+    </footer>
+  </div>
+
+  <script src="utils.js"></script>
+  <script src="review.js"></script>
+  <script>
+    (function() {
+      GeneticsApp.nav.render('review');
+      GeneticsApp.tabs.init('#mainTabs');
+      GeneticsApp.animate.init();
+
+      GeneticsApp.renderMarkComplete('mc-flashcards', 'review', 'flashcards', 'Flashcards');
+
+      if (window.ReviewPage) {
+        ReviewPage.init();
+      }
+    })();
+  </script>
+</body>
+</html>

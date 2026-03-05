@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DNA Structure &amp; Mutations &mdash; Genetics Lab</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="main-content">
+    <div class="container">
+
+      <!-- Page Header -->
+      <div class="page-header" style="border-color: var(--color-dna-light)">
+        <h1><span class="page-header-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 15c6.667-6 13.333 0 20-6"/><path d="M9 22c1.798-1.998 2.518-3.995 2.807-5.993"/><path d="M15 2c-1.798 1.998-2.518 3.995-2.807 5.993"/><path d="M17 6l-2.5-2.5"/><path d="M14 8l-1-1"/><path d="M7 18l2.5 2.5"/><path d="M3.5 14.5l.5.5"/><path d="M20 9l.5.5"/><path d="M6.5 12.6l1 .9"/><path d="M16.5 10.4l1 .9"/></svg></span> DNA Structure &amp; Mutations</h1>
+        <p>Explore the structure of DNA, practice base pairing, and learn to identify different types of mutations.</p>
+      </div>
+
+      <!-- Tabs -->
+      <div class="tabs dna-tabs" id="mainTabs">
+        <button class="tab-btn active" data-tab="tab-learn">Learn</button>
+        <button class="tab-btn" data-tab="tab-basepairing">Base Pairing</button>
+        <button class="tab-btn" data-tab="tab-mutations">Mutations</button>
+        <button class="tab-btn" data-tab="tab-quiz">Quiz</button>
+      </div>
+
+      <!-- ============== LEARN TAB ============== -->
+      <div class="tab-panel active" id="tab-learn">
+
+        <!-- DNA Introduction -->
+        <div class="card animate-in">
+          <h2 class="card-title">DNA &mdash; The Blueprint of Life</h2>
+          <p class="card-subtitle">For thousands of years, humans knew that offspring usually had traits similar to their parents, but it wasn&rsquo;t until the discovery of DNA structure that Mendel&rsquo;s laws could be explained.</p>
+
+          <div class="concept-box dna-accent">
+            <h3>What is DNA?</h3>
+            <ul>
+              <li><strong>DNA</strong> = <span class="key-term dna-term">Deoxyribonucleic acid</span></li>
+              <li>It is a <span class="key-term dna-term">polymer</span> made up of repeating units called <span class="key-term dna-term">nucleotides</span></li>
+              <li>A nucleotide consists of a <strong>sugar</strong>, a <strong>phosphate group</strong>, and a <strong>nitrogenous base</strong></li>
+              <li>There are 4 different bases: <strong>Adenine (A), Thymine (T), Guanine (G), Cytosine (C)</strong></li>
+              <li>The structure is a <span class="key-term dna-term">double helix</span> &mdash; two strands wound around each other</li>
+              <li>The <strong>sugar-phosphate backbone</strong> is on the outside; the <strong>bases</strong> are on the inside</li>
+              <li>Bases are held together by <strong>hydrogen bonds</strong></li>
+            </ul>
+          </div>
+
+          <div class="concept-box dna-accent">
+            <h3>Base Pairing Rules (Chargaff&rsquo;s Rules)</h3>
+            <div class="dna-pairing-display">
+              <div class="dna-pair-box">
+                <span class="dna-base adenine">A</span>
+                <span class="dna-bond">=</span>
+                <span class="dna-base thymine">T</span>
+              </div>
+              <div class="dna-pair-box">
+                <span class="dna-base guanine">G</span>
+                <span class="dna-bond">&equiv;</span>
+                <span class="dna-base cytosine">C</span>
+              </div>
+            </div>
+            <ul style="margin-top: var(--space-md)">
+              <li><strong>Adenine (A)</strong> always pairs with <strong>Thymine (T)</strong> &mdash; 2 hydrogen bonds</li>
+              <li><strong>Guanine (G)</strong> always pairs with <strong>Cytosine (C)</strong> &mdash; 3 hydrogen bonds</li>
+              <li>The amount of A always equals T; the amount of G always equals C</li>
+              <li>The ratios differ between species &mdash; this is what makes each species unique</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Scientists -->
+        <div class="card animate-in">
+          <h2 class="card-title">The Scientists Behind DNA</h2>
+
+          <div class="dna-scientist-grid">
+            <div class="dna-scientist-card">
+              <div class="dna-scientist-header" style="background: #cffafe">
+                <h3>Erwin Chargaff</h3>
+                <span class="dna-scientist-role">Base Pairing Rules</span>
+              </div>
+              <div class="dna-scientist-body">
+                <ul>
+                  <li>Discovered that A = T and G = C in all DNA</li>
+                  <li>This gave hints about the <strong>base pairings</strong> that occur in DNA</li>
+                  <li>The ratios differ between species, hinting DNA carries <strong>genetic information</strong></li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="dna-scientist-card">
+              <div class="dna-scientist-header" style="background: #e0e7ff">
+                <h3>Rosalind Franklin</h3>
+                <span class="dna-scientist-role">X-ray Crystallography</span>
+              </div>
+              <div class="dna-scientist-body">
+                <ul>
+                  <li>Worked with <strong>X-ray crystallography</strong> to study DNA structure</li>
+                  <li>Her work showed that the <strong>phosphates</strong> were on the outside and DNA was probably a <strong>helix</strong></li>
+                  <li>Her colleague Maurice Wilkins shared her data with Watson and Crick without her full knowledge</li>
+                  <li>She died before the Nobel Prize was awarded and could not receive it posthumously</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="dna-scientist-card">
+              <div class="dna-scientist-header" style="background: #dcfce7">
+                <h3>Watson &amp; Crick</h3>
+                <span class="dna-scientist-role">Double Helix Model</span>
+              </div>
+              <div class="dna-scientist-body">
+                <ul>
+                  <li>Determined the <strong>structure of DNA</strong> based on work by Chargaff, Franklin, Wilkins, and others</li>
+                  <li>Figured out the <strong>double helix</strong> structure with bases in the middle and sugar-phosphate on the outside</li>
+                  <li>Won the <strong>Nobel Prize in 1962</strong> (along with Wilkins) for solving the structure of DNA</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div id="mc-learn" class="mt-lg"></div>
+        </div>
+
+        <!-- DNA Structure Diagram -->
+        <div class="card animate-in">
+          <h2 class="card-title">DNA Structure</h2>
+
+          <div class="dna-structure-visual">
+            <div class="dna-helix-demo">
+              <div class="dna-strand">
+                <div class="dna-rung"><span class="dna-base adenine">A</span><span class="dna-bond-line"></span><span class="dna-base thymine">T</span></div>
+                <div class="dna-rung"><span class="dna-base cytosine">C</span><span class="dna-bond-line"></span><span class="dna-base guanine">G</span></div>
+                <div class="dna-rung"><span class="dna-base guanine">G</span><span class="dna-bond-line"></span><span class="dna-base cytosine">C</span></div>
+                <div class="dna-rung"><span class="dna-base thymine">T</span><span class="dna-bond-line"></span><span class="dna-base adenine">A</span></div>
+                <div class="dna-rung"><span class="dna-base adenine">A</span><span class="dna-bond-line"></span><span class="dna-base thymine">T</span></div>
+                <div class="dna-rung"><span class="dna-base cytosine">C</span><span class="dna-bond-line"></span><span class="dna-base guanine">G</span></div>
+                <div class="dna-rung"><span class="dna-base guanine">G</span><span class="dna-bond-line"></span><span class="dna-base cytosine">C</span></div>
+                <div class="dna-rung"><span class="dna-base thymine">T</span><span class="dna-bond-line"></span><span class="dna-base adenine">A</span></div>
+              </div>
+              <div class="dna-labels">
+                <span>&larr; Sugar-phosphate backbone</span>
+                <span>&larr; Nitrogenous bases (rungs)</span>
+                <span>&larr; Hydrogen bonds</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="vocab-grid" style="margin-top: var(--space-lg)">
+            <div class="vocab-item" style="background: var(--color-dna-light)">
+              <dl><dt style="color:#0891b2">Nucleotide</dt><dd>The building block of DNA: sugar + phosphate + base</dd></dl>
+            </div>
+            <div class="vocab-item" style="background: var(--color-dna-light)">
+              <dl><dt style="color:#0891b2">Double Helix</dt><dd>The twisted ladder shape of DNA, discovered by Watson &amp; Crick</dd></dl>
+            </div>
+            <div class="vocab-item" style="background: var(--color-dna-light)">
+              <dl><dt style="color:#0891b2">Hydrogen Bond</dt><dd>Weak bonds that hold the two DNA strands together between bases</dd></dl>
+            </div>
+            <div class="vocab-item" style="background: var(--color-dna-light)">
+              <dl><dt style="color:#0891b2">Complementary</dt><dd>Bases that pair together: A-T and G-C are complementary pairs</dd></dl>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ============== BASE PAIRING TAB ============== -->
+      <div class="tab-panel" id="tab-basepairing">
+        <div class="card">
+          <h2 class="card-title">Base Pairing Practice</h2>
+          <p class="card-subtitle">Given one strand of DNA, fill in the complementary bases. Remember: A pairs with T, and G pairs with C.</p>
+
+          <div class="dna-bp-controls">
+            <button class="btn btn-primary btn-sm" id="bpNewBtn" style="background:var(--color-dna)">New Sequence</button>
+            <button class="btn btn-secondary btn-sm" id="bpCheckBtn">Check</button>
+            <button class="btn btn-secondary btn-sm" id="bpShowBtn">Show Answers</button>
+            <span class="dna-bp-score" id="bpScore"></span>
+          </div>
+
+          <div id="bpArea"></div>
+        </div>
+
+        <div id="mc-basepairing" class="mt-lg"></div>
+      </div>
+
+      <!-- ============== MUTATIONS TAB ============== -->
+      <div class="tab-panel" id="tab-mutations">
+        <div class="card animate-in">
+          <h2 class="card-title">Types of Mutations</h2>
+          <p class="card-subtitle">A mutation is a change in the order of base pairs in DNA. Mutations can be beneficial, neutral, or harmful.</p>
+
+          <div class="concept-box dna-accent">
+            <h3>Mutation Categories</h3>
+            <ul>
+              <li><strong>Harmful (Deleterious):</strong> Can&rsquo;t make a protein, or protein ends too early</li>
+              <li><strong>Neutral:</strong> In non-coding (&ldquo;junk&rdquo;) DNA, or codes for the same amino acid</li>
+              <li><strong>Beneficial:</strong> Increases variety, may provide survival advantage</li>
+            </ul>
+          </div>
+
+          <div class="concept-box dna-accent">
+            <h3>When Do Mutations Occur?</h3>
+            <ul>
+              <li><strong>In gametes</strong> (sperm/egg) or at conception &rarr; present in ALL cells, CAN be passed to offspring (e.g., Down Syndrome, Cystic Fibrosis)</li>
+              <li><strong>After fertilization</strong> (somatic) &rarr; present in only SOME cells, NOT passed to offspring (e.g., Cancer)</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Point/Base Mutations -->
+        <div class="card animate-in">
+          <h2 class="card-title">Base (Point) Mutations</h2>
+          <p class="card-subtitle">A change in a single base or very small number of bases.</p>
+
+          <div class="dna-mutation-examples">
+            <div class="dna-mutation-card">
+              <h3>Substitution</h3>
+              <p>One base is <strong>switched</strong> for another.</p>
+              <div class="dna-seq-compare">
+                <div class="dna-seq-row">
+                  <span class="dna-seq-label">Original:</span>
+                  <span class="dna-seq">ATT CAT G<span class="dna-seq-normal">A</span>T CCT AAA GGT</span>
+                </div>
+                <div class="dna-seq-row">
+                  <span class="dna-seq-label">Mutated:</span>
+                  <span class="dna-seq">ATT CAT G<span class="dna-seq-changed">G</span>T CCT AAA GGT</span>
+                </div>
+              </div>
+              <p class="dna-mutation-note">May be <strong>silent</strong> (same amino acid), <strong>missense</strong> (different amino acid), or <strong>nonsense</strong> (stop codon). Sickle cell anemia is caused by a substitution (GAG &rarr; GTG).</p>
+            </div>
+
+            <div class="dna-mutation-card">
+              <h3>Deletion</h3>
+              <p>One or more nucleotides are <strong>removed</strong>.</p>
+              <div class="dna-seq-compare">
+                <div class="dna-seq-row">
+                  <span class="dna-seq-label">Original:</span>
+                  <span class="dna-seq">ATT CAT GAT CCT AAA GGT</span>
+                </div>
+                <div class="dna-seq-row">
+                  <span class="dna-seq-label">Mutated:</span>
+                  <span class="dna-seq">AT<span class="dna-seq-deleted">_</span> CAT GAT CCT AAA GGT</span>
+                </div>
+                <div class="dna-seq-row">
+                  <span class="dna-seq-label">Re-read:</span>
+                  <span class="dna-seq"><span class="dna-seq-changed">ATC ATG ATC CTA AAG GT</span></span>
+                </div>
+              </div>
+              <p class="dna-mutation-note">Causes a <strong>frameshift mutation</strong> &mdash; all codons after the deletion are shifted, changing every amino acid downstream.</p>
+            </div>
+
+            <div class="dna-mutation-card">
+              <h3>Insertion</h3>
+              <p>One or more nucleotides are <strong>added</strong> into the sequence.</p>
+              <div class="dna-seq-compare">
+                <div class="dna-seq-row">
+                  <span class="dna-seq-label">Original:</span>
+                  <span class="dna-seq">ATT CAT GAT CCT AAA GGT</span>
+                </div>
+                <div class="dna-seq-row">
+                  <span class="dna-seq-label">Mutated:</span>
+                  <span class="dna-seq">ATT CA<span class="dna-seq-inserted">A</span> TGA TCC TAA AGG T</span>
+                </div>
+              </div>
+              <p class="dna-mutation-note">Also causes a <strong>frameshift mutation</strong>. Huntington&rsquo;s disease involves repeated insertions.</p>
+            </div>
+
+            <div class="dna-mutation-card">
+              <h3>Inversion</h3>
+              <p>A segment of nucleotides is <strong>reversed</strong> in order.</p>
+              <div class="dna-seq-compare">
+                <div class="dna-seq-row">
+                  <span class="dna-seq-label">Original:</span>
+                  <span class="dna-seq">ATT <span class="dna-seq-normal">CAT</span> GAT CCT AAA GGT</span>
+                </div>
+                <div class="dna-seq-row">
+                  <span class="dna-seq-label">Mutated:</span>
+                  <span class="dna-seq">ATT <span class="dna-seq-changed">TAC</span> GAT CCT AAA GGT</span>
+                </div>
+              </div>
+              <p class="dna-mutation-note">Usually <strong>not a frameshift</strong> &mdash; only affects the reversed portion. May or may not change the amino acid.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Chromosomal Mutations -->
+        <div class="card animate-in">
+          <h2 class="card-title">Chromosomal Mutations</h2>
+          <p class="card-subtitle">Large-scale changes affecting entire genes or sections of chromosomes.</p>
+
+          <div class="dna-mutation-examples">
+            <div class="dna-mutation-card">
+              <h3>Gene Deletion</h3>
+              <p>Genes are permanently <strong>lost</strong> from a chromosome. The larger the deletion, the more serious the effects.</p>
+              <div class="dna-chromo-visual">
+                <div><span class="dna-gene-label">Original:</span> <span class="dna-gene">A</span><span class="dna-gene">B</span><span class="dna-gene highlight-del">C</span><span class="dna-gene highlight-del">D</span><span class="dna-gene">E</span><span class="dna-gene">F</span></div>
+                <div><span class="dna-gene-label">Mutated:</span> <span class="dna-gene">A</span><span class="dna-gene">B</span><span class="dna-gene">E</span><span class="dna-gene">F</span></div>
+              </div>
+            </div>
+            <div class="dna-mutation-card">
+              <h3>Gene Duplication</h3>
+              <p>A section of genes is <strong>copied</strong> and appears twice on the chromosome. Usually harmless &mdash; no information is lost.</p>
+              <div class="dna-chromo-visual">
+                <div><span class="dna-gene-label">Original:</span> <span class="dna-gene">A</span><span class="dna-gene">B</span><span class="dna-gene">C</span><span class="dna-gene">D</span><span class="dna-gene">E</span></div>
+                <div><span class="dna-gene-label">Mutated:</span> <span class="dna-gene">A</span><span class="dna-gene">B</span><span class="dna-gene highlight-dup">C</span><span class="dna-gene highlight-dup">D</span><span class="dna-gene highlight-dup">C</span><span class="dna-gene highlight-dup">D</span><span class="dna-gene">E</span></div>
+              </div>
+              <p class="dna-mutation-note">Can drive evolution and speciation. Huntington&rsquo;s disease involves duplications.</p>
+            </div>
+            <div class="dna-mutation-card">
+              <h3>Gene Inversion</h3>
+              <p>A section of genes is <strong>flipped</strong> in reverse order within the chromosome.</p>
+              <div class="dna-chromo-visual">
+                <div><span class="dna-gene-label">Original:</span> <span class="dna-gene">A</span><span class="dna-gene">B</span><span class="dna-gene">C</span><span class="dna-gene">D</span><span class="dna-gene">E</span></div>
+                <div><span class="dna-gene-label">Mutated:</span> <span class="dna-gene">A</span><span class="dna-gene highlight-inv">D</span><span class="dna-gene highlight-inv">C</span><span class="dna-gene highlight-inv">B</span><span class="dna-gene">E</span></div>
+              </div>
+            </div>
+            <div class="dna-mutation-card">
+              <h3>Translocation</h3>
+              <p>A section of one chromosome <strong>breaks off</strong> and attaches to a different chromosome.</p>
+              <div class="dna-chromo-visual">
+                <div><span class="dna-gene-label">Chr 1:</span> <span class="dna-gene">A</span><span class="dna-gene">B</span><span class="dna-gene highlight-trans">C</span><span class="dna-gene highlight-trans">D</span> &nbsp;&nbsp; <span class="dna-gene-label">Chr 2:</span> <span class="dna-gene">W</span><span class="dna-gene">X</span><span class="dna-gene">Y</span></div>
+                <div><span class="dna-gene-label">After:</span> <span class="dna-gene">A</span><span class="dna-gene">B</span> &nbsp;&nbsp; <span class="dna-gene-label">Chr 2:</span> <span class="dna-gene">W</span><span class="dna-gene">X</span><span class="dna-gene">Y</span><span class="dna-gene highlight-trans">C</span><span class="dna-gene highlight-trans">D</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mutation Identifier -->
+        <div class="card animate-in">
+          <h2 class="card-title">Mutation Identifier Challenge</h2>
+          <p class="card-subtitle">Look at the original and mutated DNA sequences. Identify the type of mutation.</p>
+          <div id="mutationChallenge"></div>
+        </div>
+
+        <div id="mc-mutations" class="mt-lg"></div>
+      </div>
+
+      <!-- ============== QUIZ TAB ============== -->
+      <div class="tab-panel" id="tab-quiz">
+        <div id="quizContainer"></div>
+      </div>
+
+    </div>
+
+    <footer class="footer">
+      <p>Genetics Lab &mdash; DNA Structure &amp; Mutations</p>
+    </footer>
+  </div>
+
+  <script src="utils.js"></script>
+  <script src="dna.js"></script>
+  <script>
+    (function() {
+      GeneticsApp.nav.render('dna');
+      GeneticsApp.tabs.init('#mainTabs');
+      GeneticsApp.animate.init();
+
+      GeneticsApp.renderMarkComplete('mc-learn', 'dna', 'learn', 'DNA Structure');
+      GeneticsApp.renderMarkComplete('mc-basepairing', 'dna', 'base-pairing', 'Base Pairing');
+      GeneticsApp.renderMarkComplete('mc-mutations', 'dna', 'mutations', 'Mutations');
+
+      if (window.DNAPage) {
+        DNAPage.init();
+      }
+    })();
+  </script>
+</body>
+</html>

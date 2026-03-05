@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pedigrees &mdash; Genetics Lab</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="main-content">
+    <div class="container">
+
+      <!-- Page Header -->
+      <div class="page-header" style="border-color: var(--color-pedigree-light)">
+        <h1><span class="page-header-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span> Pedigrees</h1>
+        <p>Read and build pedigree charts. Trace inheritance patterns through families and identify how traits are passed between generations.</p>
+      </div>
+
+      <!-- Tabs -->
+      <div class="tabs pedigree-tabs" id="mainTabs">
+        <button class="tab-btn active" data-tab="tab-learn">Learn</button>
+        <button class="tab-btn" data-tab="tab-practice">Practice</button>
+        <button class="tab-btn" data-tab="tab-build">Build</button>
+        <button class="tab-btn" data-tab="tab-quiz">Quiz</button>
+      </div>
+
+      <!-- ============== LEARN TAB ============== -->
+      <div class="tab-panel active" id="tab-learn">
+
+        <!-- What is a Pedigree -->
+        <div class="card animate-in">
+          <h2 class="card-title">What is a Pedigree?</h2>
+          <p class="card-subtitle">A pedigree is a diagram that shows the occurrence of a genetic trait across several generations of a family. Geneticists use pedigrees to track inheritance patterns and determine whether a trait is dominant, recessive, autosomal, or sex-linked.</p>
+
+          <div class="concept-box ped-accent">
+            <h3>Why Use Pedigrees?</h3>
+            <ul>
+              <li>Track traits through multiple generations</li>
+              <li>Determine the <span class="key-term ped-term">inheritance pattern</span> of a trait or disorder</li>
+              <li>Predict the probability of offspring inheriting a trait</li>
+              <li>Identify <span class="key-term ped-term">carriers</span> of recessive disorders</li>
+              <li>Used in genetic counseling to help families understand risk</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Pedigree Symbols -->
+        <div class="card animate-in">
+          <h2 class="card-title">Pedigree Symbols</h2>
+          <p class="card-subtitle">Pedigrees use a standardized set of symbols. Learn these &mdash; you'll need them for every pedigree problem.</p>
+
+          <div class="ped-symbols-grid">
+            <div class="ped-symbol-item">
+              <svg viewBox="0 0 60 60" width="60" height="60">
+                <rect x="10" y="10" width="40" height="40" fill="none" stroke="#1e293b" stroke-width="3" />
+              </svg>
+              <div>
+                <strong>Unaffected Male</strong>
+                <span>Empty square</span>
+              </div>
+            </div>
+            <div class="ped-symbol-item">
+              <svg viewBox="0 0 60 60" width="60" height="60">
+                <circle cx="30" cy="30" r="20" fill="none" stroke="#1e293b" stroke-width="3" />
+              </svg>
+              <div>
+                <strong>Unaffected Female</strong>
+                <span>Empty circle</span>
+              </div>
+            </div>
+            <div class="ped-symbol-item">
+              <svg viewBox="0 0 60 60" width="60" height="60">
+                <rect x="10" y="10" width="40" height="40" fill="#1e293b" stroke="#1e293b" stroke-width="3" />
+              </svg>
+              <div>
+                <strong>Affected Male</strong>
+                <span>Filled square</span>
+              </div>
+            </div>
+            <div class="ped-symbol-item">
+              <svg viewBox="0 0 60 60" width="60" height="60">
+                <circle cx="30" cy="30" r="20" fill="#1e293b" stroke="#1e293b" stroke-width="3" />
+              </svg>
+              <div>
+                <strong>Affected Female</strong>
+                <span>Filled circle</span>
+              </div>
+            </div>
+            <div class="ped-symbol-item">
+              <svg viewBox="0 0 60 60" width="60" height="60">
+                <rect x="10" y="10" width="40" height="40" fill="none" stroke="#1e293b" stroke-width="3" />
+                <line x1="10" y1="10" x2="50" y2="50" stroke="#1e293b" stroke-width="2" />
+              </svg>
+              <div>
+                <strong>Carrier Male</strong>
+                <span>Half-filled square (for recessive traits)</span>
+              </div>
+            </div>
+            <div class="ped-symbol-item">
+              <svg viewBox="0 0 60 60" width="60" height="60">
+                <circle cx="30" cy="30" r="20" fill="none" stroke="#1e293b" stroke-width="3" />
+                <path d="M30 30 L30 10 A20 20 0 0 1 30 50 Z" fill="#1e293b" />
+              </svg>
+              <div>
+                <strong>Carrier Female</strong>
+                <span>Half-filled circle (for recessive traits)</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="concept-box ped-accent" style="margin-top: var(--space-lg)">
+            <h3>Connecting Lines</h3>
+            <ul>
+              <li><strong>Horizontal line</strong> between a male and female = mating/marriage</li>
+              <li><strong>Vertical line</strong> going down = offspring</li>
+              <li><strong>Horizontal line connecting siblings</strong> = sibship line</li>
+              <li><strong>Roman numerals (I, II, III)</strong> = generations</li>
+              <li><strong>Arabic numbers (1, 2, 3)</strong> = individuals within a generation</li>
+            </ul>
+          </div>
+
+          <div id="mc-symbols" class="mt-lg"></div>
+        </div>
+
+        <!-- How to Read a Pedigree -->
+        <div class="card animate-in">
+          <h2 class="card-title">How to Read a Pedigree</h2>
+
+          <div class="concept-box ped-accent">
+            <h3>Step 1: Identify the Trait</h3>
+            <p>Look at the key/legend to determine which phenotype is being tracked. Filled symbols = affected.</p>
+          </div>
+
+          <div class="concept-box ped-accent">
+            <h3>Step 2: Determine Dominant vs Recessive</h3>
+            <ul>
+              <li><strong>Recessive trait:</strong> Two unaffected parents can have an affected child (both must be carriers)</li>
+              <li><strong>Dominant trait:</strong> At least one parent must be affected to have affected children. Trait does NOT skip generations.</li>
+            </ul>
+          </div>
+
+          <div class="concept-box ped-accent">
+            <h3>Step 3: Determine Autosomal vs X-linked</h3>
+            <ul>
+              <li><strong>Autosomal:</strong> Affects males and females equally</li>
+              <li><strong>X-linked recessive:</strong> Males are more often affected, trait skips generations, affected fathers do NOT pass to sons</li>
+              <li><strong>X-linked dominant:</strong> Affected father passes to ALL daughters but NO sons</li>
+            </ul>
+          </div>
+
+          <div class="concept-box ped-accent">
+            <h3>Step 4: Assign Genotypes</h3>
+            <ul>
+              <li>Start with affected individuals &mdash; you know their genotype with certainty</li>
+              <li>Work backwards to parents, then forwards to children</li>
+              <li>Use question marks (?) for alleles you cannot determine</li>
+            </ul>
+          </div>
+
+          <div id="mc-reading" class="mt-lg"></div>
+        </div>
+
+        <!-- Pedigree Decision Tree -->
+        <div class="card animate-in">
+          <h2 class="card-title">Pedigree Decision Tree</h2>
+          <p class="card-subtitle">Use this flowchart to identify the inheritance pattern of a trait from a pedigree.</p>
+
+          <div class="decision-tree">
+            <div class="dt-node dt-question">
+              <p>Can two <strong>unaffected parents</strong> have an <strong>affected child</strong>?</p>
+              <div class="dt-branches">
+                <div class="dt-branch">
+                  <span class="dt-label dt-yes">YES</span>
+                  <div class="dt-node dt-answer recessive">
+                    <p>Trait is <strong>RECESSIVE</strong></p>
+                  </div>
+                  <div class="dt-node dt-question">
+                    <p>Are <strong>more males</strong> affected? Does the trait <strong>skip generations</strong>?</p>
+                    <div class="dt-branches">
+                      <div class="dt-branch">
+                        <span class="dt-label dt-yes">YES</span>
+                        <div class="dt-node dt-answer final">
+                          <p><strong>X-linked Recessive</strong></p>
+                          <small>Males more often affected, carrier females possible</small>
+                        </div>
+                      </div>
+                      <div class="dt-branch">
+                        <span class="dt-label dt-no">NO</span>
+                        <div class="dt-node dt-answer final">
+                          <p><strong>Autosomal Recessive</strong></p>
+                          <small>Males and females equally affected</small>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="dt-branch">
+                  <span class="dt-label dt-no">NO</span>
+                  <div class="dt-node dt-answer dominant">
+                    <p>Trait is <strong>DOMINANT</strong></p>
+                  </div>
+                  <div class="dt-node dt-question">
+                    <p>Does an <strong>affected father</strong> pass to ALL daughters but NO sons?</p>
+                    <div class="dt-branches">
+                      <div class="dt-branch">
+                        <span class="dt-label dt-yes">YES</span>
+                        <div class="dt-node dt-answer final">
+                          <p><strong>X-linked Dominant</strong></p>
+                          <small>Father &rarr; all daughters affected</small>
+                        </div>
+                      </div>
+                      <div class="dt-branch">
+                        <span class="dt-label dt-no">NO</span>
+                        <div class="dt-node dt-answer final">
+                          <p><strong>Autosomal Dominant</strong></p>
+                          <small>Males and females equally affected</small>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div id="mc-decision" class="mt-lg"></div>
+        </div>
+
+      </div>
+
+      <!-- ============== PRACTICE TAB ============== -->
+      <div class="tab-panel" id="tab-practice">
+        <div class="card">
+          <h2 class="card-title">Pedigree Analysis Practice</h2>
+          <p class="card-subtitle">Study each pedigree, then click on individuals to reveal their genotypes. Try to figure out the genotypes before revealing them!</p>
+
+          <!-- Pedigree selector -->
+          <div class="ped-practice-nav" id="practicePedNav"></div>
+
+          <!-- Pedigree display area -->
+          <div id="practicePedArea"></div>
+        </div>
+
+        <div id="mc-practice" class="mt-lg"></div>
+      </div>
+
+      <!-- ============== BUILD TAB ============== -->
+      <div class="tab-panel" id="tab-build">
+        <div class="card">
+          <h2 class="card-title">Pedigree Builder</h2>
+          <p class="card-subtitle">Build your own pedigree chart. Add individuals, connect families, and label genotypes.</p>
+
+          <div class="ped-builder-toolbar" id="builderToolbar">
+            <div class="toolbar-group">
+              <span class="toolbar-label">Add:</span>
+              <button class="btn btn-secondary btn-sm ped-tool-btn" data-tool="male" title="Add Male">
+                <svg viewBox="0 0 24 24" width="18" height="18"><rect x="4" y="4" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+                Male
+              </button>
+              <button class="btn btn-secondary btn-sm ped-tool-btn" data-tool="female" title="Add Female">
+                <svg viewBox="0 0 24 24" width="18" height="18"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+                Female
+              </button>
+            </div>
+            <div class="toolbar-group">
+              <span class="toolbar-label">Connect:</span>
+              <button class="btn btn-secondary btn-sm ped-tool-btn" data-tool="mate" title="Mating Line">Mate</button>
+              <button class="btn btn-secondary btn-sm ped-tool-btn" data-tool="child" title="Offspring Line">Child</button>
+            </div>
+            <div class="toolbar-group">
+              <span class="toolbar-label">Edit:</span>
+              <button class="btn btn-secondary btn-sm ped-tool-btn" data-tool="toggle" title="Toggle Affected">Toggle Affected</button>
+              <button class="btn btn-secondary btn-sm ped-tool-btn" data-tool="carrier" title="Toggle Carrier">Toggle Carrier</button>
+              <button class="btn btn-secondary btn-sm ped-tool-btn" data-tool="label" title="Add Label">Label</button>
+              <button class="btn btn-secondary btn-sm ped-tool-btn" data-tool="delete" title="Delete">Delete</button>
+            </div>
+            <div class="toolbar-group">
+              <button class="btn btn-secondary btn-sm" id="builderUndo" title="Undo (Ctrl+Z)">Undo</button>
+              <button class="btn btn-secondary btn-sm" id="builderClear">Clear All</button>
+              <button class="btn btn-secondary btn-sm" id="builderExport">Export SVG</button>
+            </div>
+          </div>
+
+          <div class="ped-builder-canvas-wrapper">
+            <svg id="builderCanvas" class="ped-builder-canvas" viewBox="0 0 900 500"></svg>
+          </div>
+
+          <div class="ped-builder-tips">
+            <div class="ped-tip"><strong>Place:</strong> Select Male/Female, then click canvas</div>
+            <div class="ped-tip"><strong>Connect:</strong> Select Mate/Child, then click two individuals</div>
+            <div class="ped-tip"><strong>Move:</strong> Deselect all tools, then drag individuals</div>
+            <div class="ped-tip"><strong>Undo:</strong> Ctrl+Z or the Undo button</div>
+          </div>
+        </div>
+
+        <div id="mc-build" class="mt-lg"></div>
+      </div>
+
+      <!-- ============== QUIZ TAB ============== -->
+      <div class="tab-panel" id="tab-quiz">
+        <div id="quizContainer"></div>
+      </div>
+
+    </div>
+
+    <footer class="footer">
+      <p>Genetics Lab &mdash; Pedigrees</p>
+    </footer>
+  </div>
+
+  <script src="utils.js"></script>
+  <script src="pedigrees.js"></script>
+  <script>
+    (function() {
+      GeneticsApp.nav.render('pedigree');
+      GeneticsApp.tabs.init('#mainTabs');
+      GeneticsApp.animate.init();
+
+      GeneticsApp.renderMarkComplete('mc-symbols', 'pedigree', 'learn', 'Pedigree Symbols & Reading');
+      GeneticsApp.renderMarkComplete('mc-reading', 'pedigree', 'learn', 'Reading Pedigrees');
+      GeneticsApp.renderMarkComplete('mc-decision', 'pedigree', 'learn', 'Decision Tree');
+      GeneticsApp.renderMarkComplete('mc-practice', 'pedigree', 'practice', 'Practice');
+      GeneticsApp.renderMarkComplete('mc-build', 'pedigree', 'build', 'Build');
+
+      if (window.PedigreePage) {
+        PedigreePage.init();
+      }
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Genetics Lab — Interactive Genetics Learning</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="main-content">
+    <div class="container">
+      <!-- Hero Section -->
+      <section class="hero animate-in">
+        <h1 class="hero-title">Genetics Lab</h1>
+        <p class="hero-subtitle">
+          Master genetics through interactive lessons, practice problems, and quizzes.
+          From Punnett squares to DNA mutations — learn by doing.
+        </p>
+        <div style="margin-top:var(--space-lg)">
+          <div class="progress-bar" style="max-width:400px;margin:0 auto;height:8px">
+            <div class="progress-bar-fill" id="overallProgress" style="width:0%;background:linear-gradient(90deg,var(--color-punnett),var(--color-pedigree),var(--color-dna))"></div>
+          </div>
+          <p class="text-muted mt-sm" id="overallProgressLabel" style="font-size:0.875rem">0% Complete</p>
+        </div>
+      </section>
+
+      <!-- Topic Cards Grid -->
+      <section class="section">
+        <div class="topic-grid" id="topicGrid">
+
+          <!-- 1. Punnett Squares -->
+          <a href="punnett.html" class="topic-card animate-in" data-topic="punnett">
+            <span class="topic-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg></span>
+            <h3 class="topic-card-title">Punnett Squares & Inheritance</h3>
+            <p class="topic-card-desc">
+              Build Punnett squares, predict offspring genotypes and phenotypes, and explore all 12 inheritance patterns.
+            </p>
+            <div class="progress-label" data-progress="punnett">0%</div>
+            <div class="progress-bar">
+              <div class="progress-bar-fill" data-progress-fill="punnett" style="width:0%;background:var(--color-punnett)"></div>
+            </div>
+          </a>
+
+          <!-- 2. Pedigrees -->
+          <a href="pedigrees.html" class="topic-card animate-in" data-topic="pedigree">
+            <span class="topic-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span>
+            <h3 class="topic-card-title">Pedigrees</h3>
+            <p class="topic-card-desc">
+              Read and build pedigree charts. Identify inheritance patterns from family trees.
+            </p>
+            <div class="progress-label" data-progress="pedigree">0%</div>
+            <div class="progress-bar">
+              <div class="progress-bar-fill" data-progress-fill="pedigree" style="width:0%;background:var(--color-pedigree)"></div>
+            </div>
+          </a>
+
+          <!-- 3. Karyotypes -->
+          <a href="karyotypes.html" class="topic-card animate-in" data-topic="karyotype">
+            <span class="topic-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="20" x2="12" y2="10"/><line x1="18" y1="20" x2="18" y2="4"/><line x1="6" y1="20" x2="6" y2="16"/></svg></span>
+            <h3 class="topic-card-title">Karyotypes</h3>
+            <p class="topic-card-desc">
+              Match homologous pairs, identify sex chromosomes, and spot chromosomal abnormalities.
+            </p>
+            <div class="progress-label" data-progress="karyotype">0%</div>
+            <div class="progress-bar">
+              <div class="progress-bar-fill" data-progress-fill="karyotype" style="width:0%;background:var(--color-karyotype)"></div>
+            </div>
+          </a>
+
+          <!-- 4. DNA & Mutations -->
+          <a href="dna.html" class="topic-card animate-in" data-topic="dna">
+            <span class="topic-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 15c6.667-6 13.333 0 20-6"/><path d="M9 22c1.798-1.998 2.518-3.995 2.807-5.993"/><path d="M15 2c-1.798 1.998-2.518 3.995-2.807 5.993"/><path d="M17 6l-2.5-2.5"/><path d="M14 8l-1-1"/><path d="M7 18l2.5 2.5"/><path d="M3.5 14.5l.5.5"/><path d="M20 9l.5.5"/><path d="M6.5 12.6l1 .9"/><path d="M16.5 10.4l1 .9"/></svg></span>
+            <h3 class="topic-card-title">DNA Structure & Mutations</h3>
+            <p class="topic-card-desc">
+              Practice base pairing, identify mutation types, and see how changes affect proteins.
+            </p>
+            <div class="progress-label" data-progress="dna">0%</div>
+            <div class="progress-bar">
+              <div class="progress-bar-fill" data-progress-fill="dna" style="width:0%;background:var(--color-dna)"></div>
+            </div>
+          </a>
+
+          <!-- 5. Mitosis vs Meiosis -->
+          <a href="mitosis.html" class="topic-card animate-in" data-topic="mitosis">
+            <span class="topic-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18h8"/><path d="M3 22h18"/><path d="M14 22a7 7 0 1 0 0-14h-1"/><path d="M9 14h2"/><path d="M9 12a2 2 0 0 1-2-2V6h6v4a2 2 0 0 1-2 2Z"/><path d="M12 6V3a1 1 0 0 0-1-1H9a1 1 0 0 0-1 1v3"/></svg></span>
+            <h3 class="topic-card-title">Mitosis vs Meiosis</h3>
+            <p class="topic-card-desc">
+              Compare cell division processes, order phases, and understand key differences.
+            </p>
+            <div class="progress-label" data-progress="mitosis">0%</div>
+            <div class="progress-bar">
+              <div class="progress-bar-fill" data-progress-fill="mitosis" style="width:0%;background:var(--color-mitosis)"></div>
+            </div>
+          </a>
+
+          <!-- 6. Evolution & Genetics -->
+          <a href="evolution.html" class="topic-card animate-in" data-topic="evolution">
+            <span class="topic-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span>
+            <h3 class="topic-card-title">Evolution & Genetics</h3>
+            <p class="topic-card-desc">
+              Explore gene flow, genetic drift, and natural selection with interactive simulations.
+            </p>
+            <div class="progress-label" data-progress="evolution">0%</div>
+            <div class="progress-bar">
+              <div class="progress-bar-fill" data-progress-fill="evolution" style="width:0%;background:var(--color-evolution)"></div>
+            </div>
+          </a>
+
+          <!-- 7. Genetic Advances -->
+          <a href="advances.html" class="topic-card animate-in" data-topic="advances">
+            <span class="topic-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></span>
+            <h3 class="topic-card-title">Genetic Advances</h3>
+            <p class="topic-card-desc">
+              Learn about CRISPR, PCR, recombinant DNA, and stem cell technologies.
+            </p>
+            <div class="progress-label" data-progress="advances">0%</div>
+            <div class="progress-bar">
+              <div class="progress-bar-fill" data-progress-fill="advances" style="width:0%;background:var(--color-advances)"></div>
+            </div>
+          </a>
+
+          <!-- 8. Review & Quizzes -->
+          <a href="review.html" class="topic-card animate-in" data-topic="review">
+            <span class="topic-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="2" width="8" height="4" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4"/><path d="M12 16h4"/><path d="M8 11h.01"/><path d="M8 16h.01"/></svg></span>
+            <h3 class="topic-card-title">Review & Quizzes</h3>
+            <p class="topic-card-desc">
+              Flashcard decks for all vocabulary, comprehensive quiz bank, and progress tracking.
+            </p>
+            <div class="progress-label" data-progress="review">0%</div>
+            <div class="progress-bar">
+              <div class="progress-bar-fill" data-progress-fill="review" style="width:0%;background:var(--color-review)"></div>
+            </div>
+          </a>
+
+        </div>
+      </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>Genetics Lab &mdash; An interactive study tool for high school and introductory genetics.</p>
+    </footer>
+  </div>
+
+  <script src="utils.js"></script>
+  <script>
+    (function() {
+      // Render nav
+      GeneticsApp.nav.render('home');
+
+      // Update progress bars
+      function updateProgress() {
+        const topics = ['punnett', 'pedigree', 'karyotype', 'dna', 'mitosis', 'evolution', 'advances', 'review'];
+        topics.forEach(topic => {
+          const pct = GeneticsApp.progress.getTopicPercent(topic);
+          const label = document.querySelector(`[data-progress="${topic}"]`);
+          const fill = document.querySelector(`[data-progress-fill="${topic}"]`);
+          if (label) label.textContent = pct + '%';
+          if (fill) fill.style.width = pct + '%';
+        });
+
+        const overall = GeneticsApp.progress.getOverallPercent();
+        const overallFill = document.getElementById('overallProgress');
+        const overallLabel = document.getElementById('overallProgressLabel');
+        if (overallFill) overallFill.style.width = overall + '%';
+        if (overallLabel) overallLabel.textContent = overall + '% Complete';
+      }
+
+      updateProgress();
+      window.addEventListener('progress-updated', updateProgress);
+
+      // Scroll animations
+      GeneticsApp.animate.init();
+    })();
+  </script>
+</body>
+</html>

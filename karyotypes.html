@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Karyotypes &mdash; Genetics Lab</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="main-content">
+    <div class="container">
+
+      <!-- Page Header -->
+      <div class="page-header" style="border-color: var(--color-karyotype-light)">
+        <h1><span class="page-header-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="20" x2="12" y2="10"/><line x1="18" y1="20" x2="18" y2="4"/><line x1="6" y1="20" x2="6" y2="16"/></svg></span> Karyotypes</h1>
+        <p>Learn to read karyotypes, match homologous chromosome pairs, identify sex chromosomes, and spot chromosomal abnormalities.</p>
+      </div>
+
+      <!-- Tabs -->
+      <div class="tabs karyo-tabs" id="mainTabs">
+        <button class="tab-btn active" data-tab="tab-learn">Learn</button>
+        <button class="tab-btn" data-tab="tab-practice">Practice</button>
+        <button class="tab-btn" data-tab="tab-abnormalities">Abnormalities</button>
+        <button class="tab-btn" data-tab="tab-quiz">Quiz</button>
+      </div>
+
+      <!-- ============== LEARN TAB ============== -->
+      <div class="tab-panel active" id="tab-learn">
+
+        <div class="card animate-in">
+          <h2 class="card-title">What is a Karyotype?</h2>
+          <p class="card-subtitle">A karyotype is a picture of a complete set of chromosomes for an organism, arranged in homologous pairs by size, from largest (pair 1) to smallest (pair 22), plus the sex chromosomes.</p>
+
+          <div class="concept-box karyo-accent">
+            <h3>Key Facts</h3>
+            <ul>
+              <li>Humans have <span class="key-term karyo-term">46 chromosomes</span> (23 pairs)</li>
+              <li>Pairs 1&ndash;22 are <span class="key-term karyo-term">autosomes</span> (same in males and females)</li>
+              <li>Pair 23 is the <span class="key-term karyo-term">sex chromosomes</span> (XX = female, XY = male)</li>
+              <li>Each pair consists of <span class="key-term karyo-term">homologous chromosomes</span> &mdash; one from mom, one from dad</li>
+              <li>Chromosomes are photographed during metaphase when they are most condensed and visible</li>
+            </ul>
+          </div>
+
+          <div class="concept-box karyo-accent">
+            <h3>How Chromosomes Are Organized</h3>
+            <ul>
+              <li>Arranged by <strong>size</strong>: largest (pair 1) to smallest (pair 22)</li>
+              <li>Matched by <strong>banding pattern</strong>: each chromosome has unique dark/light bands when stained</li>
+              <li>The <strong>centromere</strong> position helps identify chromosomes (metacentric, submetacentric, acrocentric)</li>
+              <li>Sex chromosomes are always placed last (pair 23)</li>
+            </ul>
+          </div>
+
+          <div class="concept-box karyo-accent">
+            <h3>Vocabulary</h3>
+            <div class="vocab-grid" style="margin-top: var(--space-md)">
+              <div class="vocab-item" style="background: var(--color-karyotype-light)">
+                <dl><dt style="color:#be185d">Homologous Chromosomes</dt><dd>Same size, same genes, one from each parent. They pair up during meiosis.</dd></dl>
+              </div>
+              <div class="vocab-item" style="background: var(--color-karyotype-light)">
+                <dl><dt style="color:#be185d">Autosome</dt><dd>Any chromosome that is NOT a sex chromosome (chromosomes 1&ndash;22).</dd></dl>
+              </div>
+              <div class="vocab-item" style="background: var(--color-karyotype-light)">
+                <dl><dt style="color:#be185d">Sex Chromosome</dt><dd>The 23rd pair: XX (female) or XY (male). Determines biological sex.</dd></dl>
+              </div>
+              <div class="vocab-item" style="background: var(--color-karyotype-light)">
+                <dl><dt style="color:#be185d">Centromere</dt><dd>The constricted region that joins sister chromatids. Position varies by chromosome.</dd></dl>
+              </div>
+              <div class="vocab-item" style="background: var(--color-karyotype-light)">
+                <dl><dt style="color:#be185d">Diploid (2n)</dt><dd>Having two complete sets of chromosomes. Humans: 2n = 46.</dd></dl>
+              </div>
+              <div class="vocab-item" style="background: var(--color-karyotype-light)">
+                <dl><dt style="color:#be185d">Haploid (n)</dt><dd>Having one set of chromosomes. Human gametes: n = 23.</dd></dl>
+              </div>
+            </div>
+          </div>
+
+          <div id="mc-learn" class="mt-lg"></div>
+        </div>
+      </div>
+
+      <!-- ============== PRACTICE TAB ============== -->
+      <div class="tab-panel" id="tab-practice">
+        <div class="card">
+          <h2 class="card-title">Chromosome Pairing Activity</h2>
+          <p class="card-subtitle">Match each chromosome to its homologous pair. Drag chromosomes from the bank into the correct pair slot.</p>
+
+          <div class="karyo-activity-controls">
+            <button class="btn btn-primary btn-sm" id="karyoNewGame" style="background: var(--color-karyotype)">New Puzzle</button>
+            <button class="btn btn-secondary btn-sm" id="karyoCheckBtn">Check Answers</button>
+            <button class="btn btn-secondary btn-sm" id="karyoShowBtn">Show Answers</button>
+            <span class="karyo-score" id="karyoScore"></span>
+          </div>
+
+          <!-- Karyotype grid -->
+          <div class="karyo-grid-wrapper">
+            <div class="karyo-grid" id="karyoGrid"></div>
+          </div>
+
+          <!-- Chromosome bank -->
+          <div class="karyo-bank-label">Chromosome Bank &mdash; drag to match pairs above</div>
+          <div class="karyo-bank" id="karyoBank"></div>
+
+          <p class="text-muted text-center mt-md" style="font-size:0.8125rem">
+            Each slot needs its matching homologous chromosome. Match by size, band pattern, and centromere position.
+          </p>
+        </div>
+
+        <div id="mc-practice" class="mt-lg"></div>
+      </div>
+
+      <!-- ============== ABNORMALITIES TAB ============== -->
+      <div class="tab-panel" id="tab-abnormalities">
+        <div class="card animate-in">
+          <h2 class="card-title">Chromosomal Abnormalities</h2>
+          <p class="card-subtitle">Nondisjunction occurs when chromosomes fail to separate equally during gamete formation. This is the most common form of chromosome mutation.</p>
+
+          <div class="concept-box karyo-accent">
+            <h3>What is Nondisjunction?</h3>
+            <p>Nondisjunction occurs when chromosomes fail to <span class="key-term karyo-term">separate equally</span> during meiosis. This results in gametes with too many or too few chromosomes.</p>
+            <ul>
+              <li><strong>Trisomy:</strong> Three copies of a chromosome instead of two (2n + 1 = 47)</li>
+              <li><strong>Monosomy:</strong> Only one copy of a chromosome instead of two (2n &minus; 1 = 45)</li>
+              <li>40&ndash;75% of miscarriages are genetically caused, mostly in the first trimester</li>
+              <li>In general, the <strong>larger</strong> the extra chromosome, the more severe the effects</li>
+              <li>Extra sex chromosomes usually result in reproductive issues</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Individual abnormality cards -->
+        <div class="karyo-abnormality-grid" id="abnormalityCards">
+
+          <div class="card animate-in karyo-abnorm-card">
+            <div class="karyo-abnorm-header" style="background: #fef3c7; border-left: 4px solid #f59e0b">
+              <h3>Trisomy 21 &mdash; Down Syndrome</h3>
+            </div>
+            <div class="karyo-abnorm-body">
+              <div class="karyo-abnorm-karyotype" id="karyoDown"></div>
+              <div class="karyo-abnorm-info">
+                <p><strong>Chromosome count:</strong> 47 (three copies of chromosome 21)</p>
+                <p><strong>Cause:</strong> Nondisjunction &mdash; chromosome 21 fails to separate during meiosis</p>
+                <ul>
+                  <li>Most common chromosomal abnormality in live births</li>
+                  <li>Can be from gametes of either parent, or can be spontaneous</li>
+                  <li>Incidence increases with older maternal age</li>
+                  <li>Characteristic features include intellectual disability, distinctive facial features, and heart defects</li>
+                </ul>
+                <p class="karyo-karyotype-notation"><strong>Karyotype:</strong> 47, XX, +21 or 47, XY, +21</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="card animate-in karyo-abnorm-card">
+            <div class="karyo-abnorm-header" style="background: #dbeafe; border-left: 4px solid #3b82f6">
+              <h3>Turner Syndrome (XO)</h3>
+            </div>
+            <div class="karyo-abnorm-body">
+              <div class="karyo-abnorm-karyotype" id="karyoTurner"></div>
+              <div class="karyo-abnorm-info">
+                <p><strong>Chromosome count:</strong> 45 (only one X chromosome, no second sex chromosome)</p>
+                <p><strong>Cause:</strong> Nondisjunction &mdash; missing second sex chromosome</p>
+                <ul>
+                  <li>Affects <strong>females only</strong> (genotype: 45, XO)</li>
+                  <li>The <strong>only viable monosomy</strong> &mdash; missing any other chromosome is lethal</li>
+                  <li>Reproductive issues and other specific traits (short stature, webbed neck)</li>
+                </ul>
+                <p class="karyo-karyotype-notation"><strong>Karyotype:</strong> 45, X (or 45, XO)</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="card animate-in karyo-abnorm-card">
+            <div class="karyo-abnorm-header" style="background: #ede9fe; border-left: 4px solid #8b5cf6">
+              <h3>Klinefelter Syndrome (XXY)</h3>
+            </div>
+            <div class="karyo-abnorm-body">
+              <div class="karyo-abnorm-karyotype" id="karyoKlinefelter"></div>
+              <div class="karyo-abnorm-info">
+                <p><strong>Chromosome count:</strong> 47 (extra X chromosome in a male)</p>
+                <p><strong>Cause:</strong> Nondisjunction &mdash; extra X chromosome</p>
+                <ul>
+                  <li>Affects <strong>males only</strong> (genotype: 47, XXY)</li>
+                  <li>47 chromosomes total</li>
+                  <li>Reproductive issues, may have reduced muscle mass and body hair</li>
+                  <li>Extra sex chromosomes are generally less severe than extra autosomes</li>
+                </ul>
+                <p class="karyo-karyotype-notation"><strong>Karyotype:</strong> 47, XXY</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="card animate-in karyo-abnorm-card">
+            <div class="karyo-abnorm-header" style="background: #ccfbf1; border-left: 4px solid #14b8a6">
+              <h3>Trisomy X (XXX)</h3>
+            </div>
+            <div class="karyo-abnorm-body">
+              <div class="karyo-abnorm-info" style="flex:1">
+                <p><strong>Chromosome count:</strong> 47 (extra X chromosome in a female)</p>
+                <p><strong>Cause:</strong> Nondisjunction</p>
+                <ul>
+                  <li>Affects <strong>females only</strong> (genotype: 47, XXX)</li>
+                  <li>Often no visible symptoms &mdash; many women don&rsquo;t know they have it</li>
+                  <li>May have slightly taller stature, learning difficulties in some cases</li>
+                </ul>
+                <p class="karyo-karyotype-notation"><strong>Karyotype:</strong> 47, XXX</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="card animate-in karyo-abnorm-card">
+            <div class="karyo-abnorm-header" style="background: #fee2e2; border-left: 4px solid #ef4444">
+              <h3>XYY Syndrome</h3>
+            </div>
+            <div class="karyo-abnorm-body">
+              <div class="karyo-abnorm-info" style="flex:1">
+                <p><strong>Chromosome count:</strong> 47 (extra Y chromosome)</p>
+                <p><strong>Cause:</strong> Nondisjunction</p>
+                <ul>
+                  <li>Affects <strong>males only</strong> (genotype: 47, XYY)</li>
+                  <li>Often taller than average, generally mild or no symptoms</li>
+                  <li>Previously incorrectly associated with aggression (&ldquo;super male&rdquo; myth has been debunked)</li>
+                </ul>
+                <p class="karyo-karyotype-notation"><strong>Karyotype:</strong> 47, XYY</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Identification challenge -->
+        <div class="card animate-in" style="margin-top: var(--space-lg)">
+          <h2 class="card-title">Identify the Abnormality</h2>
+          <p class="card-subtitle">Look at each karyotype summary and identify the condition.</p>
+          <div id="abnormalityQuiz"></div>
+        </div>
+
+        <div id="mc-abnormalities" class="mt-lg"></div>
+      </div>
+
+      <!-- ============== QUIZ TAB ============== -->
+      <div class="tab-panel" id="tab-quiz">
+        <div id="quizContainer"></div>
+      </div>
+
+    </div>
+
+    <footer class="footer">
+      <p>Genetics Lab &mdash; Karyotypes</p>
+    </footer>
+  </div>
+
+  <script src="utils.js"></script>
+  <script src="karyotypes.js"></script>
+  <script>
+    (function() {
+      GeneticsApp.nav.render('karyotype');
+      GeneticsApp.tabs.init('#mainTabs');
+      GeneticsApp.animate.init();
+
+      GeneticsApp.renderMarkComplete('mc-learn', 'karyotype', 'learn', 'Karyotype Basics');
+      GeneticsApp.renderMarkComplete('mc-practice', 'karyotype', 'practice', 'Chromosome Pairing');
+      GeneticsApp.renderMarkComplete('mc-abnormalities', 'karyotype', 'abnormalities', 'Abnormalities');
+
+      if (window.KaryotypePage) {
+        KaryotypePage.init();
+      }
+    })();
+  </script>
+</body>
+</html>

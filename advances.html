@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Genetic Advances &mdash; Genetics Lab</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="main-content">
+    <div class="container">
+
+      <!-- Page Header -->
+      <div class="page-header" style="border-color: var(--color-advances-light)">
+        <h1><span class="page-header-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></span> Genetic Advances</h1>
+        <p>Explore modern genetic technologies: CRISPR gene editing, recombinant DNA, PCR, gel electrophoresis, and stem cells.</p>
+      </div>
+
+      <!-- Tabs -->
+      <div class="tabs adv-tabs" id="mainTabs">
+        <button class="tab-btn active" data-tab="tab-learn">Learn</button>
+        <button class="tab-btn" data-tab="tab-crispr">CRISPR</button>
+        <button class="tab-btn" data-tab="tab-pcr">PCR</button>
+        <button class="tab-btn" data-tab="tab-quiz">Quiz</button>
+      </div>
+
+      <!-- ============== LEARN TAB ============== -->
+      <div class="tab-panel active" id="tab-learn">
+
+        <!-- Overview -->
+        <div class="card animate-in">
+          <h2 class="card-title">Modern Genetic Technologies</h2>
+          <p class="card-subtitle">Advances in genetics have given us powerful tools to read, copy, edit, and use DNA in ways that were unimaginable just decades ago.</p>
+
+          <div class="adv-tech-grid">
+            <div class="adv-tech-card" style="border-left: 4px solid #f97316">
+              <h3>CRISPR-Cas9</h3>
+              <p class="adv-tech-what">Gene editing tool</p>
+              <p>Can precisely cut and replace segments of DNA. Used to potentially cure genetic diseases like sickle cell anemia.</p>
+            </div>
+            <div class="adv-tech-card" style="border-left: 4px solid #3b82f6">
+              <h3>Recombinant DNA</h3>
+              <p class="adv-tech-what">Combining DNA from different species</p>
+              <p>Used to produce insulin, growth hormones, GMO crops, and more by inserting genes into bacteria or other organisms.</p>
+            </div>
+            <div class="adv-tech-card" style="border-left: 4px solid #8b5cf6">
+              <h3>PCR</h3>
+              <p class="adv-tech-what">Polymerase Chain Reaction</p>
+              <p>Makes millions of copies of a specific DNA segment. Essential for forensics, disease diagnosis, and research.</p>
+            </div>
+            <div class="adv-tech-card" style="border-left: 4px solid #14b8a6">
+              <h3>Gel Electrophoresis</h3>
+              <p class="adv-tech-what">Separating DNA fragments</p>
+              <p>Separates DNA, RNA, or proteins by size. Creates a DNA &ldquo;fingerprint&rdquo; used in forensics and paternity testing.</p>
+            </div>
+            <div class="adv-tech-card" style="border-left: 4px solid #ec4899">
+              <h3>Stem Cells</h3>
+              <p class="adv-tech-what">Undifferentiated cells</p>
+              <p>Can divide continuously and differentiate into specialized cell types. Used to treat burns, diabetes, heart disease, and blindness.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Recombinant DNA -->
+        <div class="card animate-in">
+          <h2 class="card-title">Recombinant DNA &amp; GMOs</h2>
+          <p class="card-subtitle">Recombinant DNA is made by mixing the DNA of two or more <strong>different species</strong>.</p>
+
+          <div class="concept-box adv-accent">
+            <h3>How Recombinant DNA is Made</h3>
+            <div class="adv-steps">
+              <div class="adv-step">
+                <div class="adv-step-num" style="background:#f97316">1</div>
+                <div>
+                  <strong>Cut</strong>
+                  <p>Cut out the DNA that you want to copy using <span class="key-term adv-term">restriction enzymes</span> (molecular scissors that cut DNA at specific recognition sequences).</p>
+                </div>
+              </div>
+              <div class="adv-step">
+                <div class="adv-step-num" style="background:#f97316">2</div>
+                <div>
+                  <strong>Cut the Plasmid</strong>
+                  <p>Cut a <span class="key-term adv-term">plasmid</span> (circular DNA found in bacteria) with the same restriction enzyme.</p>
+                </div>
+              </div>
+              <div class="adv-step">
+                <div class="adv-step-num" style="background:#f97316">3</div>
+                <div>
+                  <strong>Paste</strong>
+                  <p>Insert the desired DNA into the plasmid using <span class="key-term adv-term">DNA ligase</span> (molecular glue that binds DNA ends together).</p>
+                </div>
+              </div>
+              <div class="adv-step">
+                <div class="adv-step-num" style="background:#f97316">4</div>
+                <div>
+                  <strong>Transform</strong>
+                  <p>Put the recombinant plasmid back into <span class="key-term adv-term">bacteria</span>.</p>
+                </div>
+              </div>
+              <div class="adv-step">
+                <div class="adv-step-num" style="background:#f97316">5</div>
+                <div>
+                  <strong>Grow</strong>
+                  <p>Bacteria reproduce and the plasmids produce the compound you want (e.g., insulin, growth hormone).</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="concept-box adv-accent" style="margin-top:var(--space-lg)">
+            <h3>Real-World Examples of Recombinant DNA</h3>
+            <div class="adv-examples-grid">
+              <div class="adv-example-item">
+                <strong>Human Insulin</strong>
+                <p>Human insulin gene inserted into <em>E. coli</em> or yeast (used to come from pigs and cattle)</p>
+              </div>
+              <div class="adv-example-item">
+                <strong>Chymosin (Cheese)</strong>
+                <p>Chymosin gene inserted into <em>E. coli</em> (used to be isolated from calf stomachs)</p>
+              </div>
+              <div class="adv-example-item">
+                <strong>Human Growth Hormone</strong>
+                <p>Now produced in bacteria (used to come from cadavers, which caused disease)</p>
+              </div>
+              <div class="adv-example-item">
+                <strong>Golden Rice</strong>
+                <p>Rice with carotene gene inserted &mdash; reduces vitamin A deficiency</p>
+              </div>
+              <div class="adv-example-item">
+                <strong>Insect-Resistant Crops</strong>
+                <p>Bacterial gene (Bt) inserted into crops &mdash; kills insects when they eat the plant</p>
+              </div>
+              <div class="adv-example-item">
+                <strong>Roundup Ready Canola</strong>
+                <p>Herbicide-resistant crop &mdash; farmers can spray herbicide without killing the crop</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Gel Electrophoresis -->
+        <div class="card animate-in">
+          <h2 class="card-title">Gel Electrophoresis</h2>
+          <div class="concept-box adv-accent">
+            <ul>
+              <li>Used to separate mixtures of <strong>charged molecules</strong> like DNA, RNA, and proteins</li>
+              <li>Molecules sort according to <strong>size</strong> &mdash; the <strong>smallest</strong> molecules move the <strong>fastest</strong> (travel farthest)</li>
+              <li>Creates a DNA &ldquo;fingerprint&rdquo; used for:
+                <ul style="margin-top:var(--space-xs)">
+                  <li><strong>Forensics</strong> (crime scene DNA matching)</li>
+                  <li><strong>Paternity testing</strong></li>
+                  <li><strong>Evolutionary relationships</strong> among organisms</li>
+                  <li>Finding <strong>genes for particular diseases</strong></li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Stem Cells -->
+        <div class="card animate-in">
+          <h2 class="card-title">Stem Cells</h2>
+          <p class="card-subtitle">You started as one cell &mdash; the fertilized egg (zygote). This one cell divided and changed into all the different types of cells in your body. It was the original stem cell.</p>
+
+          <div class="concept-box adv-accent">
+            <h3>What Are Stem Cells?</h3>
+            <ul>
+              <li>Cells that can continuously <strong>divide and replicate</strong></li>
+              <li>Can <strong>differentiate</strong> (change) into specialized cell types</li>
+              <li><span class="key-term adv-term">Pluripotent</span> &mdash; able to become many different cell types</li>
+            </ul>
+          </div>
+
+          <div class="concept-box adv-accent" style="margin-top:var(--space-md)">
+            <h3>Sources of Stem Cells</h3>
+            <ul>
+              <li><strong>Embryonic stem cells</strong> &mdash; from 4&ndash;5 day old blastocysts (most versatile, but ethical concerns)</li>
+              <li><strong>Adult stem cells</strong> &mdash; from bone marrow, umbilical cord blood, placentas</li>
+              <li>Adult stem cells have not been active for years but are able to self-renew indefinitely</li>
+            </ul>
+          </div>
+
+          <div class="concept-box adv-accent" style="margin-top:var(--space-md)">
+            <h3>Medical Applications</h3>
+            <div class="adv-stem-apps">
+              <div class="adv-stem-app"><strong>Skin cells</strong><span>Burn victims</span></div>
+              <div class="adv-stem-app"><strong>Islet cells</strong><span>Diabetes</span></div>
+              <div class="adv-stem-app"><strong>Myocardium</strong><span>Heart disease</span></div>
+              <div class="adv-stem-app"><strong>Retinal cells</strong><span>Blindness</span></div>
+              <div class="adv-stem-app"><strong>Nerve cells</strong><span>Neurological disorders</span></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Human Genome Project -->
+        <div class="card animate-in">
+          <h2 class="card-title">The Human Genome Project</h2>
+          <div class="concept-box adv-accent">
+            <ul>
+              <li>Completed sequencing of roughly <strong>3 billion letters</strong> of genetic code in human DNA</li>
+              <li>Finished <strong>2 years ahead of schedule</strong> thanks to robotics and supercomputers</li>
+              <li>Allows scientists to explore everything that is genetically determined about our lives</li>
+              <li>Led to advances in <strong>biology and medicine</strong></li>
+              <li>The <strong>HapMap</strong> project studies DNA sequence variations to help understand human diseases</li>
+            </ul>
+          </div>
+        </div>
+
+        <div id="mc-learn" class="mt-lg"></div>
+      </div>
+
+      <!-- ============== CRISPR TAB ============== -->
+      <div class="tab-panel" id="tab-crispr">
+        <div class="card">
+          <h2 class="card-title">CRISPR-Cas9: Gene Editing</h2>
+          <p class="card-subtitle">CRISPR (Clustered Regularly Interspaced Short Palindromic Repeats) is a revolutionary gene-editing tool that can precisely edit DNA.</p>
+
+          <div class="adv-crispr-steps">
+            <div class="adv-crispr-step">
+              <div class="adv-crispr-step-header">
+                <div class="adv-step-num" style="background:#f97316">1</div>
+                <h3>Design Guide RNA</h3>
+              </div>
+              <p>Scientists design a <strong>guide RNA</strong> that matches the DNA sequence they want to edit. This guide RNA will lead the Cas9 protein to the exact right spot.</p>
+              <div class="adv-crispr-visual">
+                <div class="adv-dna-strand">
+                  <span class="adv-dna-seg normal">A T G C C A</span>
+                  <span class="adv-dna-seg target">T G A C T T</span>
+                  <span class="adv-dna-seg normal">G C A A T G</span>
+                </div>
+                <div class="adv-guide-rna">Guide RNA: <span class="adv-dna-seg guide">A C T G A A</span></div>
+              </div>
+            </div>
+
+            <div class="adv-crispr-step">
+              <div class="adv-crispr-step-header">
+                <div class="adv-step-num" style="background:#f97316">2</div>
+                <h3>Cas9 Finds the Target</h3>
+              </div>
+              <p>The guide RNA leads the <strong>Cas9 protein</strong> (molecular scissors) to the matching DNA sequence. Cas9 scans along the DNA until it finds the perfect match.</p>
+            </div>
+
+            <div class="adv-crispr-step">
+              <div class="adv-crispr-step-header">
+                <div class="adv-step-num" style="background:#f97316">3</div>
+                <h3>Cut the DNA</h3>
+              </div>
+              <p>Cas9 makes a precise <strong>double-stranded cut</strong> in the DNA at the target location. This breaks the DNA strand.</p>
+              <div class="adv-crispr-visual">
+                <div class="adv-dna-strand">
+                  <span class="adv-dna-seg normal">A T G C C A</span>
+                  <span class="adv-dna-seg cut">&#x2702; cut &#x2702;</span>
+                  <span class="adv-dna-seg normal">G C A A T G</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="adv-crispr-step">
+              <div class="adv-crispr-step-header">
+                <div class="adv-step-num" style="background:#f97316">4</div>
+                <h3>Repair / Edit</h3>
+              </div>
+              <p>The cell&rsquo;s repair machinery fixes the break. Scientists can:</p>
+              <ul style="margin-top:var(--space-sm)">
+                <li><strong>Delete</strong> the faulty gene (cell repairs imperfectly, disabling the gene)</li>
+                <li><strong>Replace</strong> it with a corrected version (provide a DNA template for the cell to copy)</li>
+                <li><strong>Insert</strong> a new gene at that location</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- CRISPR Interactive -->
+        <div class="card animate-in">
+          <h2 class="card-title">CRISPR Step-by-Step Challenge</h2>
+          <p class="card-subtitle">Put the CRISPR-Cas9 gene editing steps in the correct order.</p>
+          <div id="crisprChallenge"></div>
+        </div>
+
+        <div id="mc-crispr" class="mt-lg"></div>
+      </div>
+
+      <!-- ============== PCR TAB ============== -->
+      <div class="tab-panel" id="tab-pcr">
+        <div class="card">
+          <h2 class="card-title">Polymerase Chain Reaction (PCR)</h2>
+          <p class="card-subtitle">PCR is used to create many <strong>copies</strong> of a specific segment of DNA. Perhaps you only have a tiny sample from a crime scene and need to do multiple tests on it.</p>
+
+          <div class="concept-box adv-accent">
+            <h3>How PCR Works &mdash; Three Steps Per Cycle</h3>
+            <p style="margin-bottom:var(--space-md)">Each cycle <strong>doubles</strong> the amount of DNA. After 20 cycles: 2<sup>20</sup> = over 1 million copies!</p>
+
+            <div class="adv-pcr-steps">
+              <div class="adv-pcr-step">
+                <div class="adv-pcr-step-header" style="background:#fee2e2">
+                  <strong style="color:#b91c1c">Step 1: Denature (95&deg;C)</strong>
+                </div>
+                <p>Heat the DNA to <strong>95&deg;C</strong> to break the hydrogen bonds between the two strands. The double-stranded DNA <strong>separates</strong> into two single strands.</p>
+                <div class="adv-pcr-visual">
+                  <div class="adv-pcr-dna double">&#x1F9EC; Double-stranded DNA</div>
+                  <div class="adv-pcr-arrow">&darr; Heat to 95&deg;C &darr;</div>
+                  <div class="adv-pcr-dna single">&#x27A1; Single strand 1</div>
+                  <div class="adv-pcr-dna single">&#x27A1; Single strand 2</div>
+                </div>
+              </div>
+
+              <div class="adv-pcr-step">
+                <div class="adv-pcr-step-header" style="background:#dbeafe">
+                  <strong style="color:#1d4ed8">Step 2: Anneal (55&deg;C)</strong>
+                </div>
+                <p>Cool to <strong>55&deg;C</strong> so that short DNA <strong>primers</strong> can bind (anneal) to the beginning of the target sequences on each strand. Primers tell DNA polymerase where to start copying.</p>
+              </div>
+
+              <div class="adv-pcr-step">
+                <div class="adv-pcr-step-header" style="background:#dcfce7">
+                  <strong style="color:#15803d">Step 3: Extend (72&deg;C)</strong>
+                </div>
+                <p>Heat to <strong>72&deg;C</strong>, the optimal temperature for <strong>Taq polymerase</strong> (a heat-stable DNA polymerase from thermophilic bacteria). It reads each strand and builds a new complementary strand.</p>
+                <p style="margin-top:var(--space-sm)"><strong>Result:</strong> Each original strand now has a new partner &mdash; the amount of DNA has <strong>doubled</strong>.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="concept-box adv-accent" style="margin-top:var(--space-lg)">
+            <h3>How Fast Does PCR Work?</h3>
+            <p>One cycle takes about <strong>1 minute</strong>. Each cycle doubles the DNA:</p>
+            <div class="adv-pcr-table-wrap">
+              <table class="mitosis-comparison-table" style="min-width:300px">
+                <thead>
+                  <tr><th>Cycles</th><th>Copies</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>1</td><td>2</td></tr>
+                  <tr><td>5</td><td>32</td></tr>
+                  <tr><td>10</td><td>1,024</td></tr>
+                  <tr><td>20</td><td>1,048,576 (over 1 million)</td></tr>
+                  <tr><td>30</td><td>1,073,741,824 (over 1 billion)</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- PCR Interactive -->
+        <div class="card animate-in">
+          <h2 class="card-title">PCR Cycle Simulator</h2>
+          <p class="card-subtitle">Step through the PCR process and watch the DNA multiply.</p>
+          <div id="pcrSimulator"></div>
+        </div>
+
+        <div id="mc-pcr" class="mt-lg"></div>
+      </div>
+
+      <!-- ============== QUIZ TAB ============== -->
+      <div class="tab-panel" id="tab-quiz">
+        <div id="quizContainer"></div>
+      </div>
+
+    </div>
+
+    <footer class="footer">
+      <p>Genetics Lab &mdash; Genetic Advances</p>
+    </footer>
+  </div>
+
+  <script src="utils.js"></script>
+  <script src="advances.js"></script>
+  <script>
+    (function() {
+      GeneticsApp.nav.render('advances');
+      GeneticsApp.tabs.init('#mainTabs');
+      GeneticsApp.animate.init();
+
+      GeneticsApp.renderMarkComplete('mc-learn', 'advances', 'learn', 'Genetic Technologies');
+      GeneticsApp.renderMarkComplete('mc-crispr', 'advances', 'crispr', 'CRISPR');
+      GeneticsApp.renderMarkComplete('mc-pcr', 'advances', 'pcr', 'PCR');
+
+      if (window.AdvancesPage) {
+        AdvancesPage.init();
+      }
+    })();
+  </script>
+</body>
+</html>

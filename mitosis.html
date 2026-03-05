@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mitosis vs Meiosis &mdash; Genetics Lab</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="main-content">
+    <div class="container">
+
+      <!-- Page Header -->
+      <div class="page-header" style="border-color: var(--color-mitosis-light)">
+        <h1><span class="page-header-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18h8"/><path d="M3 22h18"/><path d="M14 22a7 7 0 1 0 0-14h-1"/><path d="M9 14h2"/><path d="M9 12a2 2 0 0 1-2-2V6h6v4a2 2 0 0 1-2 2Z"/><path d="M12 6V3a1 1 0 0 0-1-1H9a1 1 0 0 0-1 1v3"/></svg></span> Mitosis vs Meiosis</h1>
+        <p>Compare two types of cell division, learn their phases, and understand why each matters.</p>
+      </div>
+
+      <!-- Tabs -->
+      <div class="tabs mitosis-tabs" id="mainTabs">
+        <button class="tab-btn active" data-tab="tab-learn">Learn</button>
+        <button class="tab-btn" data-tab="tab-phases">Phases</button>
+        <button class="tab-btn" data-tab="tab-comparison">Comparison</button>
+        <button class="tab-btn" data-tab="tab-quiz">Quiz</button>
+      </div>
+
+      <!-- ============== LEARN TAB ============== -->
+      <div class="tab-panel active" id="tab-learn">
+
+        <!-- Introduction -->
+        <div class="card animate-in">
+          <h2 class="card-title">Cell Division &mdash; Why Cells Divide</h2>
+          <p class="card-subtitle">All living things are made of cells. For organisms to grow, repair damage, and reproduce, cells must divide. There are two main types of cell division.</p>
+
+          <div class="concept-box mitosis-accent">
+            <h3>Two Types of Cell Division</h3>
+            <div class="mitosis-type-grid">
+              <div class="mitosis-type-card" style="border-left: 4px solid #818cf8">
+                <h4 style="color:#6366f1">Mitosis</h4>
+                <ul>
+                  <li>Produces <strong>2 identical daughter cells</strong></li>
+                  <li>Daughter cells are <strong>diploid (2n)</strong> &mdash; same chromosome number as parent</li>
+                  <li>Used for <strong>growth, repair, and asexual reproduction</strong></li>
+                  <li>Occurs in <strong>somatic (body) cells</strong></li>
+                  <li>Results in <strong>genetically identical</strong> cells (clones)</li>
+                </ul>
+              </div>
+              <div class="mitosis-type-card" style="border-left: 4px solid #c084fc">
+                <h4 style="color:#8b5cf6">Meiosis</h4>
+                <ul>
+                  <li>Produces <strong>4 unique daughter cells</strong></li>
+                  <li>Daughter cells are <strong>haploid (n)</strong> &mdash; half the chromosome number</li>
+                  <li>Used to produce <strong>gametes (sex cells: sperm &amp; eggs)</strong></li>
+                  <li>Occurs in <strong>reproductive organs</strong> (ovaries &amp; testes)</li>
+                  <li>Results in <strong>genetically unique</strong> cells (genetic variation)</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Key Vocabulary -->
+        <div class="card animate-in">
+          <h2 class="card-title">Key Vocabulary</h2>
+          <div class="vocab-grid">
+            <div class="vocab-item" style="background: var(--color-mitosis-light)">
+              <dl><dt style="color:#6366f1">Chromosome</dt><dd>A coiled structure of DNA and protein; carries genetic information. Humans have 46 (23 pairs).</dd></dl>
+            </div>
+            <div class="vocab-item" style="background: var(--color-mitosis-light)">
+              <dl><dt style="color:#6366f1">Homologous Chromosomes</dt><dd>Matching pairs of chromosomes &mdash; one from each parent. Same genes, but may have different alleles.</dd></dl>
+            </div>
+            <div class="vocab-item" style="background: var(--color-mitosis-light)">
+              <dl><dt style="color:#6366f1">Diploid (2n)</dt><dd>A cell with two complete sets of chromosomes (e.g., human body cells have 2n = 46).</dd></dl>
+            </div>
+            <div class="vocab-item" style="background: var(--color-mitosis-light)">
+              <dl><dt style="color:#6366f1">Haploid (n)</dt><dd>A cell with one set of chromosomes (e.g., human gametes have n = 23).</dd></dl>
+            </div>
+            <div class="vocab-item" style="background: var(--color-mitosis-light)">
+              <dl><dt style="color:#6366f1">Sister Chromatids</dt><dd>Two identical copies of a chromosome joined at the centromere after DNA replication.</dd></dl>
+            </div>
+            <div class="vocab-item" style="background: var(--color-mitosis-light)">
+              <dl><dt style="color:#6366f1">Centromere</dt><dd>The region where sister chromatids are joined; where spindle fibers attach during division.</dd></dl>
+            </div>
+            <div class="vocab-item" style="background: var(--color-mitosis-light)">
+              <dl><dt style="color:#6366f1">Crossing Over</dt><dd>Exchange of genetic material between homologous chromosomes during meiosis I. Increases genetic diversity.</dd></dl>
+            </div>
+            <div class="vocab-item" style="background: var(--color-mitosis-light)">
+              <dl><dt style="color:#6366f1">Cytokinesis</dt><dd>The division of the cytoplasm after nuclear division, producing separate daughter cells.</dd></dl>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mitosis Phases -->
+        <div class="card animate-in">
+          <h2 class="card-title">Mitosis &mdash; Phases</h2>
+          <p class="card-subtitle">Mitosis is a single division that produces 2 identical diploid cells. Remember the order: <strong>PMAT</strong> (Prophase, Metaphase, Anaphase, Telophase).</p>
+
+          <div class="mitosis-phases-list">
+            <div class="mitosis-phase-card">
+              <div class="mitosis-phase-header" style="background: #eef2ff">
+                <div class="mitosis-phase-icon">
+                  <svg viewBox="0 0 80 80" width="80" height="80">
+                    <ellipse cx="40" cy="40" rx="30" ry="30" fill="none" stroke="#818cf8" stroke-width="2"/>
+                    <path d="M25,25 Q30,40 25,55" stroke="#6366f1" stroke-width="3" fill="none"/>
+                    <path d="M35,20 Q40,40 35,60" stroke="#818cf8" stroke-width="3" fill="none"/>
+                    <path d="M45,20 Q50,40 45,60" stroke="#6366f1" stroke-width="3" fill="none"/>
+                    <path d="M55,25 Q60,40 55,55" stroke="#818cf8" stroke-width="3" fill="none"/>
+                  </svg>
+                </div>
+                <h3>Prophase</h3>
+              </div>
+              <ul>
+                <li>Chromosomes <strong>condense</strong> and become visible</li>
+                <li>Each chromosome consists of two <strong>sister chromatids</strong> joined at the centromere</li>
+                <li>The <strong>nuclear membrane</strong> begins to break down</li>
+                <li><strong>Spindle fibers</strong> begin to form from centrioles</li>
+              </ul>
+            </div>
+
+            <div class="mitosis-phase-card">
+              <div class="mitosis-phase-header" style="background: #eef2ff">
+                <div class="mitosis-phase-icon">
+                  <svg viewBox="0 0 80 80" width="80" height="80">
+                    <line x1="10" y1="40" x2="70" y2="40" stroke="#c7d2fe" stroke-width="1" stroke-dasharray="4"/>
+                    <rect x="33" y="28" width="5" height="10" rx="2" fill="#6366f1"/>
+                    <rect x="33" y="42" width="5" height="10" rx="2" fill="#818cf8"/>
+                    <rect x="42" y="28" width="5" height="10" rx="2" fill="#6366f1"/>
+                    <rect x="42" y="42" width="5" height="10" rx="2" fill="#818cf8"/>
+                    <line x1="5" y1="10" x2="35" y2="35" stroke="#c7d2fe" stroke-width="1"/>
+                    <line x1="75" y1="10" x2="45" y2="35" stroke="#c7d2fe" stroke-width="1"/>
+                    <line x1="5" y1="70" x2="35" y2="45" stroke="#c7d2fe" stroke-width="1"/>
+                    <line x1="75" y1="70" x2="45" y2="45" stroke="#c7d2fe" stroke-width="1"/>
+                  </svg>
+                </div>
+                <h3>Metaphase</h3>
+              </div>
+              <ul>
+                <li>Chromosomes line up at the <strong>metaphase plate</strong> (middle of the cell)</li>
+                <li><strong>Spindle fibers</strong> attach to each chromosome&rsquo;s centromere</li>
+                <li>Chromosomes are at their <strong>most condensed</strong> and visible</li>
+                <li>Think: <strong>M = Middle</strong></li>
+              </ul>
+            </div>
+
+            <div class="mitosis-phase-card">
+              <div class="mitosis-phase-header" style="background: #eef2ff">
+                <div class="mitosis-phase-icon">
+                  <svg viewBox="0 0 80 80" width="80" height="80">
+                    <line x1="40" y1="10" x2="40" y2="70" stroke="#c7d2fe" stroke-width="1" stroke-dasharray="4"/>
+                    <rect x="18" y="30" width="5" height="8" rx="2" fill="#6366f1"/>
+                    <rect x="18" y="42" width="5" height="8" rx="2" fill="#818cf8"/>
+                    <rect x="57" y="30" width="5" height="8" rx="2" fill="#6366f1"/>
+                    <rect x="57" y="42" width="5" height="8" rx="2" fill="#818cf8"/>
+                    <line x1="23" y1="34" x2="40" y2="40" stroke="#c7d2fe" stroke-width="1"/>
+                    <line x1="57" y1="34" x2="40" y2="40" stroke="#c7d2fe" stroke-width="1"/>
+                  </svg>
+                </div>
+                <h3>Anaphase</h3>
+              </div>
+              <ul>
+                <li>Sister chromatids are <strong>pulled apart</strong> to opposite poles of the cell</li>
+                <li>Spindle fibers shorten, dragging chromatids by their centromeres</li>
+                <li>Each pole now has a <strong>complete set</strong> of chromosomes</li>
+                <li>Think: <strong>A = Apart / Away</strong></li>
+              </ul>
+            </div>
+
+            <div class="mitosis-phase-card">
+              <div class="mitosis-phase-header" style="background: #eef2ff">
+                <div class="mitosis-phase-icon">
+                  <svg viewBox="0 0 80 80" width="80" height="80">
+                    <ellipse cx="25" cy="40" rx="16" ry="22" fill="none" stroke="#818cf8" stroke-width="2"/>
+                    <ellipse cx="55" cy="40" rx="16" ry="22" fill="none" stroke="#818cf8" stroke-width="2"/>
+                    <line x1="40" y1="18" x2="40" y2="62" stroke="#c084fc" stroke-width="2"/>
+                    <path d="M18,30 Q22,40 18,50" stroke="#6366f1" stroke-width="2" fill="none"/>
+                    <path d="M30,28 Q34,40 30,52" stroke="#818cf8" stroke-width="2" fill="none"/>
+                    <path d="M48,28 Q52,40 48,52" stroke="#6366f1" stroke-width="2" fill="none"/>
+                    <path d="M60,30 Q64,40 60,50" stroke="#818cf8" stroke-width="2" fill="none"/>
+                  </svg>
+                </div>
+                <h3>Telophase &amp; Cytokinesis</h3>
+              </div>
+              <ul>
+                <li>Chromosomes <strong>decondense</strong> (uncoil) at each pole</li>
+                <li><strong>Nuclear membranes</strong> re-form around each set of chromosomes</li>
+                <li>Spindle fibers disassemble</li>
+                <li><strong>Cytokinesis</strong>: the cytoplasm divides, producing <strong>2 identical daughter cells</strong></li>
+                <li>Think: <strong>T = Two cells</strong></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Meiosis Phases -->
+        <div class="card animate-in">
+          <h2 class="card-title">Meiosis &mdash; Two Divisions</h2>
+          <p class="card-subtitle">Meiosis consists of <strong>two</strong> rounds of division: Meiosis I (separation of homologous pairs) and Meiosis II (separation of sister chromatids).</p>
+
+          <div class="concept-box mitosis-accent">
+            <h3>Meiosis I &mdash; Reductive Division</h3>
+            <p style="margin-bottom:var(--space-md)">Homologous chromosomes are separated. This is where chromosome number is <strong>halved</strong> (2n &rarr; n).</p>
+            <div class="mitosis-meiosis-steps">
+              <div class="mitosis-step">
+                <strong>Prophase I</strong>
+                <p>Chromosomes condense. <strong>Crossing over</strong> occurs &mdash; homologous chromosomes exchange segments of DNA. This creates <strong>genetic variation</strong>. Nuclear membrane breaks down.</p>
+              </div>
+              <div class="mitosis-step">
+                <strong>Metaphase I</strong>
+                <p>Homologous pairs line up at the middle in <strong>tetrads</strong> (groups of 4 chromatids). <strong>Independent assortment</strong> &mdash; each pair orients randomly, creating more variation.</p>
+              </div>
+              <div class="mitosis-step">
+                <strong>Anaphase I</strong>
+                <p><strong>Homologous chromosomes</strong> are pulled apart (NOT sister chromatids). One chromosome from each pair goes to each pole.</p>
+              </div>
+              <div class="mitosis-step">
+                <strong>Telophase I &amp; Cytokinesis</strong>
+                <p>Two cells form, each with <strong>half</strong> the original chromosome number (now haploid). Each chromosome still has two sister chromatids.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="concept-box mitosis-accent" style="margin-top: var(--space-lg)">
+            <h3>Meiosis II &mdash; Equational Division</h3>
+            <p style="margin-bottom:var(--space-md)">Similar to mitosis &mdash; sister chromatids are separated. No further reduction in chromosome number.</p>
+            <div class="mitosis-meiosis-steps">
+              <div class="mitosis-step">
+                <strong>Prophase II</strong>
+                <p>Chromosomes condense again. New spindle fibers form. No crossing over occurs.</p>
+              </div>
+              <div class="mitosis-step">
+                <strong>Metaphase II</strong>
+                <p>Chromosomes line up at the middle of each cell (single file, like mitosis).</p>
+              </div>
+              <div class="mitosis-step">
+                <strong>Anaphase II</strong>
+                <p><strong>Sister chromatids</strong> are pulled apart to opposite poles.</p>
+              </div>
+              <div class="mitosis-step">
+                <strong>Telophase II &amp; Cytokinesis</strong>
+                <p>Nuclear membranes re-form. Cytoplasm divides. Result: <strong>4 unique haploid cells</strong>.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sources of Genetic Variation -->
+        <div class="card animate-in">
+          <h2 class="card-title">Sources of Genetic Variation in Meiosis</h2>
+          <div class="concept-box mitosis-accent">
+            <ol style="margin:0;padding-left:var(--space-lg)">
+              <li style="margin-bottom:var(--space-md)"><strong>Crossing Over</strong> (Prophase I) &mdash; Homologous chromosomes exchange DNA segments, creating new allele combinations on each chromosome.</li>
+              <li style="margin-bottom:var(--space-md)"><strong>Independent Assortment</strong> (Metaphase I) &mdash; Each homologous pair orients randomly at the metaphase plate. With 23 pairs, there are 2<sup>23</sup> = 8,388,608 possible combinations!</li>
+              <li><strong>Random Fertilization</strong> &mdash; Any sperm can fertilize any egg, multiplying the variation even further.</li>
+            </ol>
+          </div>
+        </div>
+
+        <div id="mc-learn" class="mt-lg"></div>
+      </div>
+
+      <!-- ============== PHASES TAB ============== -->
+      <div class="tab-panel" id="tab-phases">
+        <div class="card">
+          <h2 class="card-title">Phase Ordering Challenge</h2>
+          <p class="card-subtitle">Drag and drop (or click) the phases into the correct order. Test your knowledge of both mitosis and meiosis!</p>
+
+          <div class="mitosis-mode-select" id="phasesModeSelect">
+            <button class="btn btn-primary btn-sm mitosis-mode-btn active" data-mode="mitosis" style="background:var(--color-mitosis)">Mitosis</button>
+            <button class="btn btn-primary btn-sm mitosis-mode-btn" data-mode="meiosis1" style="background:#8b5cf6">Meiosis I</button>
+            <button class="btn btn-primary btn-sm mitosis-mode-btn" data-mode="meiosis2" style="background:#a78bfa">Meiosis II</button>
+          </div>
+
+          <div id="phasesArea"></div>
+        </div>
+
+        <!-- Phase Flashcards -->
+        <div class="card animate-in">
+          <h2 class="card-title">Phase Flashcards</h2>
+          <p class="card-subtitle">Click a card to flip and reveal what happens during each phase.</p>
+          <div id="phaseFlashcards" class="mitosis-flashcard-grid"></div>
+        </div>
+
+        <div id="mc-phases" class="mt-lg"></div>
+      </div>
+
+      <!-- ============== COMPARISON TAB ============== -->
+      <div class="tab-panel" id="tab-comparison">
+        <div class="card">
+          <h2 class="card-title">Mitosis vs Meiosis &mdash; Side by Side</h2>
+          <p class="card-subtitle">Compare the two types of cell division across key features.</p>
+
+          <div class="mitosis-comparison-table-wrap">
+            <table class="mitosis-comparison-table">
+              <thead>
+                <tr>
+                  <th>Feature</th>
+                  <th style="background:#eef2ff;color:#6366f1">Mitosis</th>
+                  <th style="background:#f3e8ff;color:#8b5cf6">Meiosis</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Purpose</strong></td>
+                  <td>Growth, repair, asexual reproduction</td>
+                  <td>Produce gametes (sex cells)</td>
+                </tr>
+                <tr>
+                  <td><strong>Where it occurs</strong></td>
+                  <td>Somatic (body) cells throughout the body</td>
+                  <td>Reproductive organs (ovaries, testes)</td>
+                </tr>
+                <tr>
+                  <td><strong>Number of divisions</strong></td>
+                  <td>1</td>
+                  <td>2 (Meiosis I and Meiosis II)</td>
+                </tr>
+                <tr>
+                  <td><strong>Daughter cells produced</strong></td>
+                  <td>2</td>
+                  <td>4</td>
+                </tr>
+                <tr>
+                  <td><strong>Chromosome number</strong></td>
+                  <td>Diploid (2n) &mdash; same as parent</td>
+                  <td>Haploid (n) &mdash; half of parent</td>
+                </tr>
+                <tr>
+                  <td><strong>Genetic result</strong></td>
+                  <td>Identical to parent (clones)</td>
+                  <td>Genetically unique</td>
+                </tr>
+                <tr>
+                  <td><strong>Crossing over?</strong></td>
+                  <td>No</td>
+                  <td>Yes (Prophase I)</td>
+                </tr>
+                <tr>
+                  <td><strong>Independent assortment?</strong></td>
+                  <td>No</td>
+                  <td>Yes (Metaphase I)</td>
+                </tr>
+                <tr>
+                  <td><strong>What lines up at metaphase?</strong></td>
+                  <td>Individual chromosomes (single file)</td>
+                  <td>Homologous pairs (in Meiosis I)</td>
+                </tr>
+                <tr>
+                  <td><strong>What is separated?</strong></td>
+                  <td>Sister chromatids</td>
+                  <td>Homologs (Meiosis I), then sister chromatids (Meiosis II)</td>
+                </tr>
+                <tr>
+                  <td><strong>Humans: starting chromosomes</strong></td>
+                  <td>46 &rarr; 46</td>
+                  <td>46 &rarr; 23</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Differences Quiz -->
+        <div class="card animate-in">
+          <h2 class="card-title">Quick Differences Quiz</h2>
+          <p class="card-subtitle">For each statement, decide if it describes <strong>Mitosis</strong>, <strong>Meiosis</strong>, or <strong>Both</strong>.</p>
+          <div id="diffQuiz"></div>
+        </div>
+
+        <div id="mc-comparison" class="mt-lg"></div>
+      </div>
+
+      <!-- ============== QUIZ TAB ============== -->
+      <div class="tab-panel" id="tab-quiz">
+        <div id="quizContainer"></div>
+      </div>
+
+    </div>
+
+    <footer class="footer">
+      <p>Genetics Lab &mdash; Mitosis vs Meiosis</p>
+    </footer>
+  </div>
+
+  <script src="utils.js"></script>
+  <script src="mitosis.js"></script>
+  <script>
+    (function() {
+      GeneticsApp.nav.render('mitosis');
+      GeneticsApp.tabs.init('#mainTabs');
+      GeneticsApp.animate.init();
+
+      GeneticsApp.renderMarkComplete('mc-learn', 'mitosis', 'learn', 'Cell Division');
+      GeneticsApp.renderMarkComplete('mc-phases', 'mitosis', 'phases', 'Phases');
+      GeneticsApp.renderMarkComplete('mc-comparison', 'mitosis', 'comparison', 'Comparison');
+
+      if (window.MitosisPage) {
+        MitosisPage.init();
+      }
+    })();
+  </script>
+</body>
+</html>
